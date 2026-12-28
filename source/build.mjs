@@ -3,11 +3,48 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { rankRivers, MIN_STATIONS } from './ranking.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const IN = path.join(here, 'rios-data'), OUT = path.join(here, '..', 'data');
 fs.mkdirSync(OUT, { recursive: true });
 const rd = f => { const p = path.join(IN, f); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : null; };
-const wr = (f, o) => { fs.writeFileSync(path.join(OUT, f), JSON.stringify(o)); console.log(f, fs.statSync(path.join(OUT, f)).size, 'bytes'); };
+/* ---------- Spanish: the research files are in English, the site is in Spanish ---------- */
+const ES = {}; { const l = fs.readFileSync(path.join(here, 'es.txt'), 'utf8').replace(/\r/g, '').split('\n').filter(s => s && s[0] !== '#'); for (let i = 0; i + 1 < l.length; i += 2) ES[l[i]] = l[i + 1].trim(); }
+// repeated wording, applied when a text has no entry of its own in es.txt
+const RULES = [
+  [/^Watershed (\d+)/, 'Cuenca $1'], [/^Municipality · /, 'Municipio · '], [/^Water-quality station/, 'Estación de calidad del agua'], [/^SIAPA drinking-water plant/, 'Planta potabilizadora del SIAPA'],
+  [/^Industrial facility · $/, 'Planta industrial'], [/^Industrial facility · /, 'Planta industrial · '],
+  [/Quimica$/, 'Química'], [/Equipos y articulos electronicos, electricos y domesticos/, 'Equipos y artículos electrónicos, eléctricos y domésticos'], [/Articulos y productos plasticos/, 'Artículos y productos plásticos'],
+  [/Articulos y productos metalicos/, 'Artículos y productos metálicos'], [/Metalurgica \(incluye la siderurgica\)/, 'Metalúrgica (incluye la siderúrgica)'], [/Generación de energia electrica/, 'Generación de energía eléctrica'],
+  [/^storage tank \(tanque\)/, 'Tanque de almacenamiento'], [/^water tower/, 'Torre de agua'], [/^covered reservoir \(tanque\/cisterna\)/, 'Tanque cubierto / cisterna'], [/^well \(pozo\)/, 'Pozo'],
+  [/^drinking fountain \(bebedero\)/, 'Bebedero'], [/^water point/, 'Toma de agua'], [/^water works/, 'Instalación de agua'], [/^pumping station \(cárcamo\/rebombeo\)/, 'Estación de bombeo (cárcamo/rebombeo)'],
+  [/^A (\d+) m stretch of (.+) that runs in a pipe or culvert under the city\.$/, 'Un tramo de $1 m de $2 que corre entubado bajo la ciudad.'], [/ \(piped\)$/, ' (entubado)'],
+  [/Unnamed drain/, 'dren sin nombre'], [/Unnamed canal/, 'canal sin nombre'], [/Unnamed stream/, 'arroyo sin nombre'],
+  [/^RETC — RETC (\d{4}) filing, NRA (\S+)$/, 'RETC — registro RETC $1, NRA $2'], [/^CONAGUA station /, 'Estación CONAGUA '],
+  [/^RETC releases to water ([\d, -]+?)( \([^)]*\))?\./, 'Descargas al agua en el RETC: $1$2.'], [/\(small amounts\)/, '(cantidades pequeñas)'], [/ Basin attribution uncertain\./, ' Atribución de cuenca incierta.'],
+  [/^Aquifer /, 'Acuífero '], [/Cajititlan/, 'Cajititlán'], [/\bPoncitlan\b/, 'Poncitlán'], [/\bOcotlan\b/g, 'Ocotlán'],
+  [/In deficit: more surface water is allocated than is available downstream\./, 'En déficit: hay más agua superficial asignada que la disponible aguas abajo.'], [/Small positive availability\./, 'Disponibilidad ligeramente positiva.'],
+  [/^Zula joins the Santiago at Ocotlán \(Ocotlán point falls in this polygon\)\./, 'El Zula se une al Santiago en Ocotlán (dentro de esta cuenca).'],
+  [/^Lowest Lerma basin; .*?test\)\./, 'La cuenca más baja del Lerma; contiene el Lago de Chapala (no existe una cuenca aparte para el lago en la lista de 757).'],
+  [/^Lerma upstream of Chapala \(La Piedad-Yurecuaro reach\)/, 'El Lerma aguas arriba de Chapala (tramo La Piedad-Yurécuaro).'], [/^Closed basin SW of Guadalajara/, 'Cuenca cerrada al suroeste de Guadalajara.'],
+  [/^Lerma tributary entering just above Chapala/, 'Afluente del Lerma que entra justo antes de Chapala.'], [/^Coastal plain to the Pacific mouth/, 'Planicie costera hasta la desembocadura en el Pacífico.'],
+  [/^Contains Aguamilpa reservoir/, 'Contiene la presa Aguamilpa.'], [/^Contains El Cajon dam/, 'Contiene la presa El Cajón.'], [/^Upper Rio Verde \(Los Altos\)/, 'Alto Río Verde (Los Altos).'],
+  [/^Contains central Guadalajara, .*?test\)\./, 'Contiene el centro de Guadalajara, el norte de Zapopan, la barranca de Huentitán y Tesistán.'],
+  [/^Ocotlán outlet to below El Salto\/Juanacatlan .*?sub-basin\./, 'De la salida en Ocotlán hasta después de El Salto/Juanacatlán; incluye el sureste del área metropolitana y la subcuenca El Ahogado.'],
+  [/^Lower Rio Verde \(El Zapotillo \/ Purgatorio reach\) to its confluence with the Santiago near Arcediano/, 'Bajo Río Verde (tramo El Zapotillo / Purgatorio) hasta su confluencia con el Santiago cerca de Arcediano.'],
+  [/\(La Laja subbasin\)/, '(subcuenca La Laja)'], [/\(upper\)/, '(parte alta)'],
+  [/ Photo: /, ' Foto: '], [/public domain, via Wikimedia/, 'dominio público, vía Wikimedia'], [/, via Wikimedia Commons\.$/, ', vía Wikimedia Commons.'], [/hm³\/yr/g, 'hm³/año'], [/\bm3\/s/g, 'm³/s']];
+const LEFT = new Set(), ENGLISH = /\b(the|of|and|with|from|at|near|water|river|to|by|is|are|unnamed|station|plant|dam|flow|since|for)\b/i;
+const tr = s => { if (typeof s !== 'string' || !s || /^https?:/.test(s)) return s; if (ES[s]) return ES[s];
+  const photo = s.match(/^(.*?)( Photo: .*)$/); let t = photo && ES[photo[1]] ? ES[photo[1]] + photo[2] : s;
+  for (const [a, b] of RULES) t = t.replace(a, b); t = t.replace(/^(dren|canal|arroyo) sin/, m => m[0].toUpperCase() + m.slice(1));
+  if (ENGLISH.test(t.replace(/Photo:.*|Foto:.*/, ''))) LEFT.add(t); return t; };
+const trProps = p => { const q = { ...p }; for (const k of ['name', 'kind', 'desc', 'short']) if (q[k]) q[k] = tr(q[k]);
+  if (q.rows) q.rows = JSON.stringify(JSON.parse(q.rows).map(r => r.map(tr))); if (q.src) q.src = JSON.stringify(JSON.parse(q.src).map(tr)); return q; };
+const trInfo = (o, k) => typeof o === 'string' ? (/^(layers|img|img_page|source|sources|date|min_label)$/.test(k) ? o : tr(o)) : Array.isArray(o) ? o.map(x => trInfo(x, k)) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, trInfo(v, k)])) : o;
+const wr = (f, o) => { o = o.features ? { ...o, features: o.features.map(x => ({ ...x, properties: trProps(x.properties) })) } : trInfo(o);
+  fs.writeFileSync(path.join(OUT, f), JSON.stringify(o)); console.log(f, fs.statSync(path.join(OUT, f)).size, 'bytes'); };
+process.on('exit', () => { if (LEFT.size) console.log('\nNot translated (add to source/es.txt):\n' + [...LEFT].join('\n')); });
 const P = rd('pollution.json'), H = rd('hydro.json'), S = rd('siapa.json');
 const fmt = n => typeof n === 'number' ? (Math.abs(n) >= 100 ? Math.round(n).toLocaleString('en') : +n.toFixed(2) + '') : String(n ?? '');
 const pt = (layer, lat, lon, props) => (lat == null || lon == null || isNaN(+lat) || isNaN(+lon)) ? null :
@@ -79,6 +116,24 @@ for (const f of st?.features || []) {
   if (!name || have.has(name)) continue;
   const lines = f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.coordinates;
   (extra[name] ||= { cls, lines: [] }).lines.push(...lines.map(l => dp(l, 0.00025).map(p => R(p, 1e5))));
+}
+// full Lerma, headwaters to Chapala: shortest route along the OSM ways, bridging the few unmapped gaps with straight joins
+{
+  const km = (a, c) => Math.hypot((a[0] - c[0]) * 104, (a[1] - c[1]) * 111);
+  const ways = rd('osm_lerma.json').elements.map(w => w.geometry.map(p => [p.lon, p.lat]));
+  const id = new Map(), P = [], adj = [], node = p => { const k = p.join(); if (!id.has(k)) { id.set(k, P.length); P.push(p); adj.push([]); } return id.get(k); };
+  const link = (a, c, w, gap) => { adj[a].push([c, w, gap]); adj[c].push([a, w, gap]); };
+  for (const w of ways) for (let i = 1; i < w.length; i++) link(node(w[i - 1]), node(w[i]), km(w[i - 1], w[i]), 0);
+  for (const e of new Set(ways.flatMap(w => [node(w[0]), node(w.at(-1))]))) P.forEach((p, k) => { const d = km(P[e], p); if (k !== e && d < 6.5) link(e, k, d * 6 + 0.05, d); });
+  const near = t => P.reduce((s, p, k) => km(p, t) < km(P[s], t) ? k : s, 0), from = near([-99.5059, 19.1635]), to = near([-102.7907, 20.3179]);
+  const dist = P.map(() => Infinity), prev = [], heap = [[0, from]]; dist[from] = 0;
+  const up = i => { while (i && heap[(i - 1) >> 1][0] > heap[i][0]) { const j = (i - 1) >> 1; [heap[i], heap[j]] = [heap[j], heap[i]]; i = j; } };
+  const pop = () => { const t = heap[0], l = heap.pop(); if (heap.length) { heap[0] = l; let i = 0; for (;;) { let s = i; for (const c of [2 * i + 1, 2 * i + 2]) if (c < heap.length && heap[c][0] < heap[s][0]) s = c; if (s === i) break; [heap[i], heap[s]] = [heap[s], heap[i]]; i = s; } } return t; };
+  while (heap.length) { const [d, u] = pop(); if (u === to) break; if (d > dist[u]) continue; for (const [v, w, gap] of adj[u]) if (d + w < dist[v]) { dist[v] = d + w; prev[v] = [u, gap]; heap.push([dist[v], v]); up(heap.length - 1); } }
+  if (dist[to] === Infinity) throw new Error('Lerma: no continuous route'); const line = [P[to]], gaps = [];
+  for (let k = to; k !== from; k = prev[k][0]) { if (prev[k][1]) gaps.push(prev[k][1]); line.push(P[prev[k][0]]); }
+  line.reverse(); console.log('Lerma', Math.round(line.reduce((s, p, i) => i ? s + km(p, line[i - 1]) : 0, 0)), 'km, straight joins (km):', gaps.map(g => g.toFixed(2)).join(' ') || 'none');
+  rivers.features.find(f => f.properties.name === 'Río Lerma').geometry = { type: 'MultiLineString', coordinates: [dp(line, 0.00025).map(p => R(p, 1e5))] };
 }
 // OSM routes the Lerma through the lake to Ocotlán; cut it at the lake mouth
 for (const f of rivers.features) if (f.properties.name === 'Río Lerma') f.geometry.coordinates = f.geometry.coordinates.map(l => l.filter(p => p[0] > -102.745)).filter(l => l.length > 1);
@@ -385,3 +440,12 @@ const info = {
   } : null
 };
 wr('info.json', info);
+
+/* ---------- national ranking, most polluted to cleanest (see ranking.mjs) ---------- */
+{
+  const { rivers } = rankRivers(path.join(IN, 'conagua_calidad_2012-2025.xlsx'));
+  const out = { period: '2012–2025', min: MIN_STATIONS, source: 'https://www.gob.mx/conagua/es/articulos/indicadores-de-calidad-del-agua',
+    rivers: rivers.map(r => ({ name: r.name, states: r.states, idx: +r.idx.toFixed(1), n: r.n, red: r.red, yellow: r.yellow, green: r.green,
+      pts: r.stations.map(s => [+s.lon.toFixed(4), +s.lat.toFixed(4), s.site, s.light, Math.round(s.idx), s.state]) })) };
+  fs.writeFileSync(path.join(OUT, 'ranking.json'), JSON.stringify(out)); console.log('ranking.json', out.rivers.length, 'rivers');
+}

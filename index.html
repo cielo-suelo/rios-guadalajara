@@ -1,42 +1,42 @@
 <!doctype html>
-<html lang="en">
+<html lang="es-MX">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ríos de Guadalajara</title>
+<title>El cauce del agua: De Lerma al Pacífico</title>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700&display=swap">
 <style>
-/* Full-bleed satellite map with the site's printed black-on-white panel; water colors read on imagery. */
-:root{--paper:#ffffff;--ink:#000000;--soft:#3a3a3a;--space:#05070a;
+/* Full-bleed satellite map with a white panel: black text, blue (--line) rules and buttons, Bitter throughout. */
+:root{--paper:#ffffff;--ink:#000000;--soft:#3a3a3a;--line:#0000ff;--tint:#eef0ff;
   --river:#38c6f4;--santiago:#ff3b2f;--lerma:#ff9a1f;--urban:#ffe14d;--supply:#2f7bff;--wet:#2fd08a;--industry:#ff2bd6;
   --ok:#1a9850;--warn:#f2b600;--bad:#d7191c;
-  --head:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;--mono:"IBM Plex Mono",Consolas,monospace;}
+  --head:Bitter,Georgia,serif;}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html,body{margin:0;height:100%;overflow:hidden;background:var(--space);color:var(--ink);font-family:var(--head)}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--paper);color:var(--ink);font-family:var(--head)}
 #map{position:fixed;inset:0}
-button{font:inherit;color:inherit;background:var(--paper);border:2px solid var(--ink);cursor:pointer}
-button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px var(--ink)}
-a{color:var(--ink)}
-.panel{position:fixed;z-index:2;top:16px;left:16px;bottom:16px;width:400px;background:var(--paper);border:2px solid var(--ink);display:flex;flex-direction:column;overflow:hidden}
-.panel header{padding:14px 18px 10px;border-bottom:2px solid var(--ink)}
-.panel h1{margin:0;font-size:1.65rem;letter-spacing:.03em;text-transform:uppercase;line-height:1.05}
-.panel .sub{font-family:var(--mono);font-size:.74rem;color:var(--soft);margin:6px 0 0}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:2px solid var(--ink)}
-.tabs button{border:0;padding:8px 6px;min-height:48px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;font-size:.8rem;line-height:1.1}
-.tabs button+button{border-left:2px solid var(--ink)}
-.tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper)}
-.tabs small{display:block;font-family:var(--mono);font-weight:400;text-transform:none;letter-spacing:0;font-size:.66rem;margin-top:2px}
+button{font:inherit;color:var(--line);background:var(--paper);border:2px solid var(--line);cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px var(--line)}
+a{color:var(--line)}
+.panel{position:fixed;z-index:2;top:16px;left:16px;bottom:16px;width:400px;background:var(--paper);border:2px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+.panel header{padding:14px 18px 10px;border-bottom:2px solid var(--line)}
+.panel h1{margin:0;color:var(--line);font-size:1.65rem;line-height:1.05}
+.panel .sub{font-family:var(--head);font-size:.74rem;color:var(--line);margin:6px 0 0}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:2px solid var(--line)}
+.tabs button{border:0;padding:8px 3px;min-height:48px;font-weight:700;font-size:.76rem;line-height:1.1}
+.tabs button+button{border-left:2px solid var(--line)}
+.tabs button[aria-selected="true"]{background:var(--line);color:var(--paper)}
+.tabs small{display:block;font-family:var(--head);font-weight:400;font-size:.66rem;margin-top:2px}
 .body{flex:1;overflow-y:auto;padding:12px 18px 18px;display:flex;flex-direction:column;gap:14px}
-.body h2{margin:0;font-size:1rem;text-transform:uppercase;letter-spacing:.05em}
-.body h3{margin:0;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;font-family:var(--mono);font-weight:600;color:var(--soft)}
+.body h2{margin:0;font-size:1rem;}
+.body h3{margin:0;font-size:.82rem;font-family:var(--head);font-weight:600;color:var(--soft)}
 .body p{margin:0;font-size:.95rem;line-height:1.45}
-.mono{font-family:var(--mono);font-size:.76rem;color:var(--soft)}
-.group{display:flex;flex-direction:column;gap:2px;border-top:2px solid var(--ink);padding-top:8px}
+.mono{font-family:var(--head);font-size:.76rem;color:var(--soft)}
+.group{display:flex;flex-direction:column;gap:2px;border-top:2px solid var(--line);padding-top:8px}
 .layer{display:grid;grid-template-columns:20px 28px 1fr;gap:8px;align-items:center;min-height:34px;cursor:pointer;font-size:.92rem;line-height:1.15}
-.layer input{width:18px;height:18px;margin:0;accent-color:#000}
-.layer small{display:block;font-family:var(--mono);font-size:.68rem;color:var(--soft)}
+.layer input{width:18px;height:18px;margin:0;accent-color:var(--line)}
+.layer small{display:block;font-family:var(--head);font-size:.68rem;color:var(--soft)}
 .sw{width:28px;height:14px;display:block;position:relative}
 .sw.line{height:0;border-top:4px solid}
 .sw.dash{height:0;border-top:3px dashed}
@@ -44,107 +44,125 @@ a{color:var(--ink)}
 .sw.dot{width:14px;height:14px;border-radius:50%;border:2px solid #fff;margin-left:7px;box-shadow:0 0 0 1px #000}
 .sw.ring{width:14px;height:14px;border-radius:50%;border:4px solid;background:#000;margin-left:7px}
 .sw.sq{width:13px;height:13px;border:2px solid #fff;margin-left:7px;box-shadow:0 0 0 1px #000;transform:rotate(45deg)}
-.sw.sat{border:2px solid var(--ink);background:linear-gradient(135deg,#59704a,#2b3d2a 50%,#8a7a5c)}
-.chips{display:flex;flex-wrap:wrap;gap:4px 12px;font-family:var(--mono);font-size:.7rem}
+.sw.sat{border:2px solid var(--line);background:linear-gradient(135deg,#59704a,#2b3d2a 50%,#8a7a5c)}
+.chips{display:flex;flex-wrap:wrap;gap:4px 12px;font-family:var(--head);font-size:.7rem}
 .chips span{display:inline-flex;gap:5px;align-items:center}
 .chips i{width:11px;height:11px;border-radius:50%;display:inline-block;border:1px solid #000}
-.story{display:flex;flex-direction:column;gap:0;border-top:2px solid var(--ink)}
-.chap{border-bottom:1px solid var(--ink);padding:10px 0;display:flex;flex-direction:column;gap:6px}
-.chap button{text-align:left;border:0;padding:0;background:none;display:flex;gap:10px;align-items:baseline;font-weight:700;text-transform:uppercase;letter-spacing:.03em;font-size:.95rem}
-.chap button b{font-family:var(--mono);font-size:.75rem;border:2px solid var(--ink);padding:1px 6px;min-width:30px;text-align:center}
-.chap[aria-current="step"] button b{background:var(--ink);color:var(--paper)}
+.story{display:flex;flex-direction:column;gap:0;border-top:2px solid var(--line)}
+.chap{border-bottom:1px solid var(--line);padding:10px 0;display:flex;flex-direction:column;gap:6px}
+.chap button{text-align:left;border:0;padding:0;background:none;display:flex;gap:10px;align-items:baseline;font-weight:700;font-size:.95rem}
+.chap button b{font-family:var(--head);font-size:.75rem;border:2px solid var(--line);padding:1px 6px;min-width:30px;text-align:center}
+.chap[aria-current="step"] button b{background:var(--line);color:var(--paper)}
 .chap .txt{font-size:.92rem;line-height:1.45;display:none}
 .chap[aria-current="step"] .txt{display:block}
 .chap .txt p+p{margin-top:6px}
 .chap .pager{margin-bottom:8px}
-.src{font-family:var(--mono);font-size:.68rem;color:var(--soft);word-break:break-word}
+.src{font-family:var(--head);font-size:.68rem;color:var(--soft);word-break:break-word}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.stats div{border-top:1px solid var(--ink);padding-top:4px;font-size:.82rem;line-height:1.25}
-.stats b{display:block;font-size:1.3rem;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.stats div{border-top:1px solid var(--line);padding-top:4px;font-size:.82rem;line-height:1.25}
+.stats b{display:block;font-size:1.3rem;font-family:var(--head);font-variant-numeric:tabular-nums}
 .chart svg{width:100%;height:auto;display:block}
-.chart text{font-family:var(--mono);font-size:10px;fill:var(--soft)}
-.facts{display:flex;flex-direction:column;margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
-.facts li{border-bottom:1px solid var(--ink)}
+.chart text{font-family:var(--head);font-size:10px;fill:var(--soft)}
+.facts{display:flex;flex-direction:column;margin:0;padding:0;list-style:none;border-top:2px solid var(--line)}
+.facts li{border-bottom:1px solid var(--line)}
 .facts li>button{width:100%;text-align:left;border:0;border-left:4px solid transparent;padding:9px 8px 9px 10px;background:none;display:flex;flex-direction:column;gap:2px}
-.facts li>button:hover{border-left-color:var(--soft)}
-.facts li>button b{font-family:var(--mono);font-size:.7rem;font-weight:400;color:var(--soft)}
+.facts li>button:hover{border-left-color:var(--line)}
+.facts li>button b{font-family:var(--head);font-size:.7rem;font-weight:400;color:var(--soft)}
 .facts li>button span{font-weight:700;font-size:.92rem;line-height:1.2}
-.facts li[aria-current] > button{border-left-color:var(--santiago);background:#f2f2f2}
+.facts li[aria-current] > button{border-left-color:var(--line);background:var(--tint)}
 .facts .txt{display:none;padding:0 10px 12px 14px;font-size:.9rem;line-height:1.45;flex-direction:column;gap:8px}
 .facts li[aria-current] .txt{display:flex}
-.facts .place{font-family:var(--mono);font-size:.7rem;color:var(--soft)}
-.facts figure{margin:0}.facts img{width:100%;display:block;border:2px solid var(--ink)}
-.facts figcaption{font-family:var(--mono);font-size:.62rem;color:var(--soft);margin-top:3px}
-.next{align-self:flex-start;font-weight:700;text-transform:uppercase;letter-spacing:.03em;padding:8px 12px;min-height:40px}
-.pager{display:flex;gap:8px}.pager button{padding:4px 10px;font-family:var(--mono);font-size:.72rem}
+.facts .place{font-family:var(--head);font-size:.7rem;color:var(--soft)}
+.facts figure{margin:0}.facts img{width:100%;display:block;border:2px solid var(--line)}
+.facts figcaption{font-family:var(--head);font-size:.62rem;color:var(--soft);margin-top:3px}
+.next{align-self:flex-start;font-weight:700;padding:8px 12px;min-height:40px}
+.pager{display:flex;gap:8px}.pager button{padding:4px 10px;font-family:var(--head);font-size:.72rem}
 .fact-pin{width:26px;height:26px;border-radius:50%;border:4px solid var(--santiago);background:rgba(0,0,0,.35);box-shadow:0 0 0 3px #fff}
-.credit{font-family:var(--mono);font-size:.64rem;color:var(--soft);line-height:1.4}
-.stamp{position:fixed;z-index:2;right:16px;bottom:30px;background:var(--paper);border:2px solid var(--ink);padding:6px 10px;font-family:var(--mono);font-size:.72rem;max-width:min(320px,calc(100vw - 32px))}
+.rank{display:flex;flex-direction:column;margin:0;padding:0;list-style:none;border-top:2px solid var(--line)}
+.rank li{border-bottom:1px solid var(--line)}
+.rank button{width:100%;border:0;background:none;text-align:left;color:var(--ink);padding:7px 6px;display:grid;grid-template-columns:30px 14px 1fr auto;gap:8px;align-items:center}
+.rank button:hover,.rank li[aria-current] button{background:var(--tint)}
+.rank .n{color:var(--line);font-weight:700;font-size:.8rem;text-align:right;font-variant-numeric:tabular-nums}
+.rank i,.rank-key i{width:14px;height:14px;border-radius:50%;border:1px solid #000;display:inline-block}
+.rank strong{display:block;color:var(--line);font-size:.92rem;line-height:1.2}
+.rank small{display:block;font-size:.68rem;color:var(--soft)}
+.rank .v{font-weight:700;font-size:.85rem;font-variant-numeric:tabular-nums}
+.rank-key{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.7rem}.rank-key span{display:inline-flex;gap:5px;align-items:center}
+.how{font-size:.8rem;line-height:1.45}.how summary{cursor:pointer;color:var(--line);font-weight:700}.how p{font-size:.8rem;margin-top:6px}
+.credit{font-family:var(--head);font-size:.64rem;color:var(--soft);line-height:1.4}
+.stamp{position:fixed;z-index:2;right:16px;bottom:30px;background:var(--paper);border:2px solid var(--line);padding:6px 10px;font-family:var(--head);font-size:.72rem;max-width:min(320px,calc(100vw - 32px))}
 /* info card: docked top-right, never over the side panel */
-.info{position:fixed;z-index:3;top:16px;right:56px;width:min(350px,calc(100vw - 500px));min-width:260px;max-height:calc(100vh - 110px);overflow:auto;background:var(--paper);border:2px solid var(--ink);box-shadow:4px 4px 0 rgba(0,0,0,.6);padding:12px 14px 10px}
+.info{position:fixed;z-index:3;top:16px;right:56px;width:min(350px,calc(100vw - 500px));min-width:260px;max-height:calc(100vh - 110px);overflow:auto;background:var(--paper);border:2px solid var(--line);padding:12px 14px 10px}
 .info .x{position:sticky;top:0;float:right;width:40px;height:40px;margin:-6px -8px 0 6px;font-size:1.4rem;line-height:1;font-weight:700;z-index:1}
 .info-ring{width:22px;height:22px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #000,inset 0 0 0 2px #000;pointer-events:none}
-.pop h4{margin:0 0 2px 0;font-size:1rem;text-transform:uppercase;letter-spacing:.02em;line-height:1.1}
-.pop .k{font-family:var(--mono);font-size:.68rem;color:var(--soft);text-transform:uppercase;letter-spacing:.05em}
+.pop h4{margin:0 0 2px 0;font-size:1rem;line-height:1.1}
+.pop .k{font-family:var(--head);font-size:.68rem;color:var(--soft);}
 .pop p{margin:6px 0;font-size:.86rem;line-height:1.38}
 .pop table{border-collapse:collapse;width:100%;font-size:.76rem;margin:6px 0;font-variant-numeric:tabular-nums}
-.pop td{border-top:1px solid #ccc;padding:3px 4px 3px 0;vertical-align:top}
-.pop td:first-child{font-family:var(--mono);font-size:.68rem;color:var(--soft);width:42%}
-.pop .links{font-family:var(--mono);font-size:.66rem;word-break:break-all;max-height:5.5em;overflow:auto}
-.pop .tag{display:inline-block;font-family:var(--mono);font-size:.66rem;border:1px solid var(--ink);padding:0 5px;margin-right:4px}
+.pop td{border-top:1px solid #c4c8ff;padding:3px 4px 3px 0;vertical-align:top}
+.pop td:first-child{font-family:var(--head);font-size:.68rem;color:var(--soft);width:42%}
+.pop .links{font-family:var(--head);font-size:.66rem;word-break:break-all;max-height:5.5em;overflow:auto}
+.pop .tag{display:inline-block;font-family:var(--head);font-size:.66rem;border:1px solid var(--line);padding:0 5px;margin-right:4px}
 .pop .tag.ROJO{background:var(--bad);color:#fff;border-color:var(--bad)}.pop .tag.AMARILLO{background:var(--warn)}.pop .tag.VERDE{background:var(--ok);color:#fff;border-color:var(--ok)}
 .pop .scroll{max-height:none}
-.maplibregl-ctrl-attrib{font-family:var(--mono);font-size:10px}
+.maplibregl-ctrl-attrib{font-family:var(--head);font-size:10px}
 .home-ctrl button{width:auto!important;height:auto!important;min-height:44px;padding:4px 6px!important;display:flex!important;flex-direction:column;align-items:center;font-size:16px;line-height:1;font-weight:700;background:#fff}
-.home-ctrl small{font-family:var(--mono);font-size:9px;font-weight:600;text-transform:uppercase;margin-top:2px}
+.home-ctrl small{font-family:var(--head);font-size:9px;font-weight:600;margin-top:2px}
 .movepad button{font-size:15px;line-height:1;border:0;background:#fff}
 .movepad button+button{border-top:1px solid #ddd}
-/* air pollution: own button + time bar */
-.air-btn{position:fixed;z-index:2;top:16px;left:432px;padding:8px 12px;min-height:40px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;font-size:.82rem;box-shadow:3px 3px 0 rgba(0,0,0,.5)}
-.air-btn[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-.air{position:fixed;z-index:2;top:66px;left:432px;width:min(470px,calc(100vw - 900px));min-width:330px;background:var(--paper);border:2px solid var(--ink);padding:10px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:3px 3px 0 rgba(0,0,0,.5)}
-.air .row{display:flex;gap:8px;align-items:center}
-.air select{font:inherit;font-size:.85rem;border:2px solid var(--ink);padding:4px;flex:1;min-width:0;background:#fff}
-.air input[type=range]{flex:1;accent-color:#000;min-width:0}
-.air .play{width:40px;height:34px;font-size:1rem;flex:none}
-.air .date{font-family:var(--mono);font-size:.85rem;font-weight:600;min-width:84px;text-align:right}
-.air .legend{display:flex;flex-direction:column;gap:2px;font-family:var(--mono);font-size:.66rem;color:var(--soft)}
-.air .ramp{height:10px;border:1px solid var(--ink)}
-.air .ends{display:flex;justify-content:space-between}
-.air p{margin:0;font-size:.8rem;line-height:1.35}
+/* button over the map */
+.map-btns{position:fixed;z-index:2;top:16px;left:432px;display:flex;gap:8px}
+.map-btn .slim{display:none}
+.map-btn{padding:8px 12px;min-height:40px;font-weight:700;font-size:.82rem}
 @media (max-width:760px){
-  .air-btn{top:auto;bottom:calc(55vh + 12px);left:12px}
-  .air{top:auto;bottom:calc(55vh + 62px);left:12px;right:12px;width:auto;min-width:0}
+  .map-btns{top:auto;bottom:calc(55vh + 12px);left:12px}.map-btn{padding:6px 9px;font-size:.76rem}.map-btn .wide{display:none}.map-btn .slim{display:inline}
   .panel{top:auto;left:0;right:0;bottom:0;width:auto;max-height:55vh;border-width:2px 0 0;padding-bottom:env(safe-area-inset-bottom,0px)}
   .panel header{padding:10px 16px 8px}.panel h1{font-size:1.3rem}.panel .sub{display:none}
   .body{padding:10px 16px 16px}
   .stamp{top:12px;bottom:auto;right:56px;left:12px;max-width:none}
   .info{top:56px;left:12px;right:56px;width:auto;min-width:0;max-height:calc(45vh - 70px)}
 }
+/* solid blue action buttons */
+.next,.pager button,.chap .pager button,.map-btn,.info .x{background:var(--line);color:#fff;border:2px solid var(--line)}
+.chap .pager button,.pager button{padding:6px 12px;font-size:.76rem;font-weight:700}
+.next:hover,.pager button:hover,.chap .pager button:hover,.map-btn:hover,.info .x:hover{background:#0000c4;border-color:#0000c4}
+button:disabled{opacity:.4;cursor:default}
+.tabs button:not([aria-selected="true"]):hover{background:var(--tint)}
+.layer{padding:4px 0}
+.maplibregl-ctrl-group{border-radius:0!important;overflow:hidden}
+.maplibregl-ctrl-group button,.home-ctrl button,.movepad button{background-color:var(--line)!important;color:#fff}
+.maplibregl-ctrl-group button:hover{background-color:#0000c4!important}
+.maplibregl-ctrl-group button+button{border-top:1px solid #8c8cff!important}
+.maplibregl-ctrl-group .maplibregl-ctrl-icon{filter:brightness(0) invert(1)}
 </style>
 </head>
 <body>
-<div id="map" role="img" aria-label="Satellite map of the rivers of Jalisco around Guadalajara with layers for pollution, industry and water infrastructure"></div>
+<div id="map" role="img" aria-label="Mapa satelital de los ríos de Jalisco alrededor de Guadalajara, con capas de contaminación, industria e infraestructura del agua"></div>
 
-<aside class="panel" aria-label="Map controls and story">
+<aside class="panel" aria-label="Controles del mapa e historia">
   <header>
-    <h1>Ríos de Guadalajara</h1>
-    <p class="sub">Lerma · Chapala · Santiago → Pacific. Rivers, water regions, pollution and the city's water system.</p>
+    <h1>El cauce del agua: De Lerma al Pacífico</h1>
+    <p class="sub">Lerma · Chapala · Santiago → Pacífico. Ríos, regiones hídricas, contaminación y el sistema de agua de la ciudad.</p>
 
   </header>
   <div class="tabs" role="tablist">
-    <button role="tab" id="t-story" aria-selected="true" aria-controls="p-story">Why polluted<small>6 stops</small></button>
-    <button role="tab" id="t-facts" aria-selected="false" aria-controls="p-facts">Key facts<small>20 facts</small></button>
-    <button role="tab" id="t-layers" aria-selected="false" aria-controls="p-layers">Layers<small>toggle data</small></button>
-    <button role="tab" id="t-chapala" aria-selected="false" aria-controls="p-chapala">Chapala<small>lake level</small></button>
+    <button role="tab" id="t-rank" aria-selected="false" aria-controls="p-rank">Ríos de México<small>por estado del agua</small></button>
+    <button role="tab" id="t-story" aria-selected="true" aria-controls="p-story">La historia<small>6 paradas</small></button>
+    <button role="tab" id="t-facts" aria-selected="false" aria-controls="p-facts">Datos clave<small>20 datos</small></button>
+    <button role="tab" id="t-layers" aria-selected="false" aria-controls="p-layers">Capas<small>ver u ocultar</small></button>
+    <button role="tab" id="t-chapala" aria-selected="false" aria-controls="p-chapala">Chapala<small>nivel del lago</small></button>
+  </div>
+  <div class="body" id="p-rank" role="tabpanel" aria-labelledby="t-rank" hidden>
+    <div id="rank-intro"></div>
+    <ol class="rank" id="rank"></ol>
   </div>
   <div class="body" id="p-story" role="tabpanel" aria-labelledby="t-story">
-    <p>Guadalajara drinks from Lake Chapala and dumps its wastewater into the Río Santiago, which leaves the same lake. Follow the water from the Lerma to the Pacific.</p>
+    <p>Guadalajara bebe del Lago de Chapala y vierte sus aguas residuales en el Río Santiago, que nace del mismo lago. Sigue el agua desde el Lerma hasta el Pacífico.</p>
     <div class="story" id="story"></div>
-    <button type="button" class="next" id="to-facts">Key facts</button>
+    <button type="button" class="next" id="to-facts">Datos clave</button>
   </div>
   <div class="body" id="p-facts" role="tabpanel" aria-labelledby="t-facts" hidden>
-    <p>What studies, inspections and human-rights bodies have found. Click a fact to see where it happened.</p>
+    <p>Lo que han encontrado estudios, inspecciones y organismos de derechos humanos. Haz clic en un dato para ver dónde ocurrió.</p>
     <ul class="facts" id="facts"></ul>
   </div>
   <div class="body" id="p-layers" role="tabpanel" aria-labelledby="t-layers" hidden>
@@ -155,15 +173,9 @@ a{color:var(--ink)}
     <div id="chapala"></div>
   </div>
 </aside>
-<aside class="info" id="info" aria-label="Details of the selected place" hidden><button type="button" class="x" id="info-x" aria-label="Close details">×</button><div id="info-body"></div></aside>
-<button type="button" class="air-btn" id="air-btn" aria-pressed="false" aria-controls="air">Air pollution over time</button>
-<section class="air" id="air" aria-label="Air pollution over time" hidden>
-  <div class="row"><select id="air-ds" aria-label="Pollutant"></select></div>
-  <div class="row"><button type="button" class="play" id="air-play" aria-label="Play">▶</button><input type="range" id="air-t" aria-label="Date"><span class="date" id="air-date"></span></div>
-  <div class="legend"><div class="ramp" id="air-ramp"></div><div class="ends"><span id="air-lo"></span><span id="air-hi"></span></div></div>
-  <p id="air-note"></p>
-</section>
-<div class="stamp" id="stamp">Click any river, point or area for details and sources.</div>
+<aside class="info" id="info" aria-label="Detalles del lugar seleccionado" hidden><button type="button" class="x" id="info-x" aria-label="Cerrar detalles">×</button><div id="info-body"></div></aside>
+<div class="map-btns"><button type="button" class="map-btn" id="course-btn"><span class="wide">Del Lerma al Pacífico</span><span class="slim">Lerma–Pacífico</span></button></div>
+<div class="stamp" id="stamp">Haz clic en un río, punto o área para ver detalles y fuentes.</div>
 
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js" crossorigin="anonymous"></script><script>
 const D = 'data/';
@@ -173,10 +185,10 @@ const map = new maplibregl.Map({
   container: 'map',
   style: { version: 8, glyphs: 'https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf',
     sources: {
-      sat: { type: 'raster', tileSize: 256, maxzoom: 19, attribution: 'Imagery © Esri, Maxar, Earthstar Geographics',
+      sat: { type: 'raster', tileSize: 256, maxzoom: 19, attribution: 'Imágenes © Esri, Maxar, Earthstar Geographics',
         tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'] },
       // topography: AWS Terrain Tiles (Terrarium encoding, public, no key)
-      dem: { type: 'raster-dem', encoding: 'terrarium', tileSize: 256, maxzoom: 14, attribution: 'Terrain: AWS Terrain Tiles (SRTM, GMTED, INEGI and others)',
+      dem: { type: 'raster-dem', encoding: 'terrarium', tileSize: 256, maxzoom: 14, attribution: 'Relieve: AWS Terrain Tiles (SRTM, GMTED, INEGI y otros)',
         tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'] },
       dem3d: { type: 'raster-dem', encoding: 'terrarium', tileSize: 256, maxzoom: 14,
         tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'] },
@@ -186,22 +198,23 @@ const map = new maplibregl.Map({
     layers: [{ id: 'sat', type: 'raster', source: 'sat', paint: { 'raster-saturation': -0.25, 'raster-brightness-max': 0.85 } },
              { id: 'hillshade', type: 'hillshade', source: 'dem', paint: { 'hillshade-exaggeration': 0.45, 'hillshade-shadow-color': '#000000', 'hillshade-highlight-color': '#ffffff', 'hillshade-accent-color': '#2b2b2b', 'hillshade-illumination-direction': 315 } },
              { id: 'ref', type: 'raster', source: 'ref', layout: { visibility: 'none' } }] },
-  center: [-103.35, 20.67], zoom: 7, maxZoom: 18, maxPitch: 85, attributionControl: { compact: true }
+  center: [-103.35, 20.67], zoom: 7, maxZoom: 18, maxPitch: 85, attributionControl: { compact: true },
+  locale: { 'AttributionControl.ToggleAttribution': 'Mostrar u ocultar créditos', 'Map.Title': 'Mapa', 'Marker.Title': 'Marcador', 'NavigationControl.ZoomIn': 'Acercar', 'NavigationControl.ZoomOut': 'Alejar', 'NavigationControl.ResetBearing': 'Orientar al norte' }
 });
 map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'top-right');
 // 3D movement pad: tilt, rotate and move forward/back/sideways in the direction you are looking
 class MovePad {
   onAdd(m) {
-    const B = [['tilt-up', '⤒', 'Tilt up (look toward the horizon)', () => m.easeTo({ pitch: Math.min(85, m.getPitch() + 15), duration: 400 })],
-      ['tilt-down', '⤓', 'Tilt down (look straight down)', () => m.easeTo({ pitch: Math.max(0, m.getPitch() - 15), duration: 400 })],
-      ['rot-l', '⟲', 'Rotate left', () => m.easeTo({ bearing: m.getBearing() - 30, duration: 400 })],
-      ['rot-r', '⟳', 'Rotate right', () => m.easeTo({ bearing: m.getBearing() + 30, duration: 400 })],
-      ['fwd', '▲', 'Move forward', () => step(0)], ['back', '▼', 'Move back', () => step(180)],
-      ['left', '◀', 'Move left', () => step(-90)], ['right', '▶', 'Move right', () => step(90)]];
+    const B = [['tilt-up', '⤒', 'Inclinar hacia el horizonte', () => m.easeTo({ pitch: Math.min(85, m.getPitch() + 15), duration: 400 })],
+      ['tilt-down', '⤓', 'Inclinar hacia abajo (vista desde arriba)', () => m.easeTo({ pitch: Math.max(0, m.getPitch() - 15), duration: 400 })],
+      ['rot-l', '⟲', 'Girar a la izquierda', () => m.easeTo({ bearing: m.getBearing() - 30, duration: 400 })],
+      ['rot-r', '⟳', 'Girar a la derecha', () => m.easeTo({ bearing: m.getBearing() + 30, duration: 400 })],
+      ['fwd', '▲', 'Avanzar', () => step(0)], ['back', '▼', 'Retroceder', () => step(180)],
+      ['left', '◀', 'Mover a la izquierda', () => step(-90)], ['right', '▶', 'Mover a la derecha', () => step(90)]];
     // move a quarter of the screen in the direction relative to where the camera faces
     const step = dir => { const a = (dir) * Math.PI / 180, d = Math.min(m.getCanvas().clientWidth, m.getCanvas().clientHeight) / 4; m.panBy([Math.sin(a) * d, -Math.cos(a) * d], { duration: 400 }); };
     this.el = document.createElement('div'); this.el.className = 'maplibregl-ctrl maplibregl-ctrl-group movepad';
-    this.el.setAttribute('role', 'group'); this.el.setAttribute('aria-label', '3D movement');
+    this.el.setAttribute('role', 'group'); this.el.setAttribute('aria-label', 'Movimiento en 3D');
     for (const [id, t, label, fn] of B) { const b = document.createElement('button'); b.type = 'button'; b.className = 'mp-' + id; b.textContent = t; b.title = label; b.setAttribute('aria-label', label); b.addEventListener('click', fn); this.el.appendChild(b); }
     return this.el;
   }
@@ -211,7 +224,7 @@ class MovePad {
 class HomeBtn {
   onAdd() {
     this.el = document.createElement('div'); this.el.className = 'maplibregl-ctrl maplibregl-ctrl-group home-ctrl';
-    const b = document.createElement('button'); b.type = 'button'; b.title = 'Zoom out to all of Jalisco'; b.setAttribute('aria-label', 'Zoom out to all of Jalisco');
+    const b = document.createElement('button'); b.type = 'button'; b.title = 'Alejar para ver todo Jalisco'; b.setAttribute('aria-label', 'Alejar para ver todo Jalisco');
     b.innerHTML = '<span aria-hidden="true">⤢</span><small>Jalisco</small>';
     b.addEventListener('click', () => { closeInfo(); if (factPin) factPin.remove(); homeView(true); });
     this.el.appendChild(b); return this.el;
@@ -269,9 +282,9 @@ document.getElementById('info-x').addEventListener('click', closeInfo);
 addEventListener('keydown', e => { if (e.key === 'Escape') closeInfo(); });
 
 // start downloading the data right away, while the base map loads
-const DATA = Promise.all(['municipios.geojson', 'rivers.geojson', 'cuencas.geojson', 'points.geojson', 'lines.geojson', 'polys.geojson', 'info.json', 'states.geojson', 'mx_rivers.geojson', 'buried.geojson'].map(get));
+const DATA = Promise.all(['municipios.geojson', 'rivers.geojson', 'cuencas.geojson', 'points.geojson', 'lines.geojson', 'polys.geojson', 'info.json', 'states.geojson', 'mx_rivers.geojson', 'buried.geojson', 'ranking.json'].map(get));
 map.on('load', async () => {
-  const [muni, rivers, cuencas, pts, lines, polys, info, states, mxr, buried] = await DATA;
+  const [muni, rivers, cuencas, pts, lines, polys, info, states, mxr, buried, ranking] = await DATA;
   INFO = info || {};
   const byLayer = (fc, layer) => ({ type: 'FeatureCollection', features: (fc?.features || []).filter(f => f.properties.layer === layer) });
 
@@ -282,7 +295,7 @@ map.on('load', async () => {
     map.addLayer({ id: 'cuencas-line', type: 'line', source: 'cuencas', paint: { 'line-color': '#ffffff', 'line-width': 2.2, 'line-dasharray': [3, 2], 'line-opacity': .85 } });
     map.addLayer({ id: 'cuencas-label', type: 'symbol', source: 'cuencas', minzoom: 7.5, layout: { 'text-field': ['get', 'name'], 'text-font': ['Open Sans Semibold'], 'text-size': 11, 'text-transform': 'uppercase', 'text-letter-spacing': .05 }, paint: { 'text-color': '#fff', 'text-halo-color': '#000', 'text-halo-width': 1.4 } });
     clickable('cuencas-fill');
-    def({ id: 'cuencas', group: 'Water regions', label: 'Watersheds (CONAGUA, DOF)', sub: 'red tint = water deficit', sw: ['poly', '#fff'], on: false, layers: ['cuencas-fill', 'cuencas-line', 'cuencas-label'] });
+    def({ id: 'cuencas', group: 'Regiones hídricas', label: 'Cuencas (CONAGUA, DOF)', sub: 'tono rojo = déficit de agua', sw: ['poly', '#fff'], on: false, layers: ['cuencas-fill', 'cuencas-line', 'cuencas-label'] });
   }
   const aqf = byLayer(polys, 'aquifer');
   if (aqf.features.length) {
@@ -300,7 +313,7 @@ map.on('load', async () => {
     map.addSource('muni-lab', { type: 'geojson', data: lab });
     map.addLayer({ id: 'muni-label', type: 'symbol', source: 'muni-lab', minzoom: 8.6, layout: { 'text-field': ['get', 'NOMGEO'], 'text-font': ['Open Sans Semibold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 9, 10, 12, 13], 'symbol-placement': 'point' }, paint: { 'text-color': '#fff', 'text-halo-color': 'rgba(0,0,0,.85)', 'text-halo-width': 1.3 } });
     clickable('muni-fill');
-    def({ id: 'muni', group: 'Water regions', label: 'Municipal limits (INEGI 2022)', sub: 'Metro Guadalajara shaded', sw: ['poly', '#ddd'], on: true, layers: ['muni-fill', 'muni-line', 'muni-label'] });
+    def({ id: 'muni', group: 'Regiones hídricas', label: 'Límites municipales (INEGI 2022)', sub: 'Área Metropolitana de Guadalajara sombreada', sw: ['poly', '#ddd'], on: true, layers: ['muni-fill', 'muni-line', 'muni-label'] });
   }
   /* states of Mexico, Jalisco highlighted */
   if (states) {
@@ -314,9 +327,9 @@ map.on('load', async () => {
     map.addSource('states-lab', { type: 'geojson', data: lab });
     map.addLayer({ id: 'states-label', type: 'symbol', source: 'states-lab', maxzoom: 8.6, layout: { 'text-field': ['get', 'name'], 'text-font': ['Open Sans Semibold'], 'text-transform': 'uppercase', 'text-letter-spacing': .12,
       'text-size': ['case', ['get', 'jalisco'], 17, 12] }, paint: { 'text-color': ['case', ['get', 'jalisco'], COLORS.urban, '#ffffff'], 'text-halo-color': '#000', 'text-halo-width': 1.6 } });
-    def({ id: 'states', group: 'Water regions', label: 'States of Mexico', sub: 'Jalisco outlined in yellow · Natural Earth', sw: ['poly', COLORS.urban], on: true, keep: true, layers: ['states-line', 'jalisco-glow', 'jalisco-line', 'states-label'] });
+    def({ id: 'states', group: 'Regiones hídricas', label: 'Estados de México', sub: 'Jalisco con contorno amarillo · Natural Earth', sw: ['poly', COLORS.urban], on: true, keep: true, layers: ['states-line', 'jalisco-glow', 'jalisco-line', 'states-label'] });
   }
-  if (aqf.features.length) def({ id: 'aquifers', group: 'Water regions', label: 'Aquifers (centroids)', sub: 'availability per DOF', sw: ['dot', 'transparent'], on: false, layers: ['aquifers'] });
+  if (aqf.features.length) def({ id: 'aquifers', group: 'Regiones hídricas', label: 'Acuíferos (centroides)', sub: 'disponibilidad según el DOF', sw: ['dot', 'transparent'], on: false, layers: ['aquifers'] });
 
   /* Mexico: national rivers (below the detailed local rivers) */
   if (mxr) {
@@ -327,20 +340,30 @@ map.on('load', async () => {
     map.addLayer({ id: 'mxr-label', type: 'symbol', source: 'mxr', minzoom: 5, filter: ['has', 'lab'], layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': ['Open Sans Semibold'],
       'text-size': ['interpolate', ['linear'], ['zoom'], 5, w(12, 10), 10, w(14, 12)], 'symbol-spacing': 260, 'text-max-angle': 60, 'text-padding': 1 }, paint: { 'text-color': '#bfe9ff', 'text-halo-color': '#000', 'text-halo-width': 1.5 } });
     clickable('mxr');
-    def({ id: 'mxr', group: 'Rivers', label: 'Rivers of Mexico (Natural Earth)', sub: `${mxr.features.filter(f => !f.properties.lab).length} named rivers · labels from zoom 5`, sw: ['line', '#8fd8ff'], on: true, keep: true, layers: ['mxr', 'mxr-label'] });
+    def({ id: 'mxr', group: 'Ríos', label: 'Ríos de México (Natural Earth)', sub: `${mxr.features.filter(f => !f.properties.lab).length} ríos con nombre · acércate para ver más nombres`, sw: ['line', '#8fd8ff'], on: true, keep: true, layers: ['mxr', 'mxr-label'] });
   }
 
   /* rivers */
   if (rivers) {
     map.addSource('rivers', { type: 'geojson', data: rivers });
     const col = ['match', ['get', 'cls'], 'santiago', COLORS.santiago, 'lerma', COLORS.lerma, 'urban', COLORS.urban, COLORS.river];
-    map.addLayer({ id: 'rivers-casing', type: 'line', source: 'rivers', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#000', 'line-opacity': .55, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, ['match', ['get', 'cls'], 'santiago', 4, 2.5], 12, ['match', ['get', 'cls'], 'santiago', 8, 5]] } });
-    map.addLayer({ id: 'rivers', type: 'line', source: 'rivers', filter: ['!=', ['get', 'cls'], 'urban'], layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': col, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, ['match', ['get', 'cls'], 'santiago', 2.4, 1.3], 12, ['match', ['get', 'cls'], 'santiago', 5, 3]] } });
+    map.addLayer({ id: 'rivers-casing', type: 'line', source: 'rivers', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#000', 'line-opacity': .55, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, ['match', ['get', 'cls'], ['santiago', 'lerma'], 4, 2.5], 12, ['match', ['get', 'cls'], ['santiago', 'lerma'], 8, 5]] } });
+    map.addLayer({ id: 'rivers', type: 'line', source: 'rivers', filter: ['!=', ['get', 'cls'], 'urban'], layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': col, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, ['match', ['get', 'cls'], ['santiago', 'lerma'], 2.4, 1.3], 12, ['match', ['get', 'cls'], ['santiago', 'lerma'], 5, 3]] } });
     map.addLayer({ id: 'rivers-urban', type: 'line', source: 'rivers', filter: ['==', ['get', 'cls'], 'urban'], paint: { 'line-color': COLORS.urban, 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 1.5, 13, 3.5], 'line-dasharray': [2, 1] } });
     clickable('rivers-urban');
     map.addLayer({ id: 'rivers-label', type: 'symbol', source: 'rivers', minzoom: 8, layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': ['Open Sans Semibold'], 'text-size': 12, 'symbol-spacing': 420 }, paint: { 'text-color': col, 'text-halo-color': '#000', 'text-halo-width': 1.6 } });
+    // names of the two main rivers in the wide view: the real lines wind too much for curved text, so label a coarse copy
+    const every = (l, n) => l.filter((p, i) => i % n === 0 || i === l.length - 1);
+    map.addSource('main-lab', { type: 'geojson', data: { type: 'FeatureCollection', features: [['Río Lerma', 'lerma'], ['Río Santiago', 'santiago']].map(([name, cls]) => ({ type: 'Feature', properties: { name, cls },
+      geometry: { type: 'MultiLineString', coordinates: rivers.features.find(f => f.properties.cls === cls).geometry.coordinates.filter(l => l.length > 60).map(l => every(l, cls === 'lerma' ? 250 : 40)) } })) } });
+    map.addLayer({ id: 'main-label', type: 'symbol', source: 'main-lab', minzoom: 5, maxzoom: 8, layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': ['Open Sans Semibold'], 'text-size': 13, 'text-max-angle': 70, 'text-offset': [0, -.9], 'symbol-spacing': 300 }, paint: { 'text-color': col, 'text-halo-color': '#000', 'text-halo-width': 1.6 } });
     clickable('rivers');
-    def({ id: 'rivers', group: 'Rivers', label: 'Rivers (OpenStreetMap)', sub: 'Santiago · Lerma · tributaries · urban streams (dashed)', sw: ['line', COLORS.santiago], on: true, layers: ['rivers-casing', 'rivers', 'rivers-urban', 'rivers-label'] });
+    document.getElementById('course-btn').addEventListener('click', () => {
+      closeInfo(); if (factPin) factPin.remove(); setVis(CAT.find(e => e.id === 'rivers'), true);
+      const m = matchMedia('(max-width:760px)').matches;
+      fitMap([[-105.5, 19.15], [-99.45, 21.95]], { padding: m ? { top: 60, left: 20, right: 60, bottom: innerHeight * .55 + 60 } : { top: 80, left: 440, right: 80, bottom: 60 }, bearing: 0, pitch: tilted(0), duration: 1800 });
+    });
+    def({ id: 'rivers', group: 'Ríos', label: 'Ríos (OpenStreetMap)', sub: 'Santiago · Lerma · afluentes · arroyos urbanos (línea discontinua)', sw: ['line', COLORS.santiago], on: true, layers: ['rivers-casing', 'rivers', 'rivers-urban', 'rivers-label', 'main-label'] });
   }
   /* buried rivers: dashed, under the city */
   if (buried?.features.length) {
@@ -351,20 +374,20 @@ map.on('load', async () => {
     map.addLayer({ id: 'buried-approx', type: 'line', source: 'buried', filter: ['==', ['get', 'how'], 'approx'], paint: { 'line-color': '#7fe3ff', 'line-width': bw, 'line-dasharray': [0.6, 2.2], 'line-opacity': 0.75 } });
     map.addLayer({ id: 'buried-label', type: 'symbol', source: 'buried', minzoom: 12, filter: ['!=', ['get', 'how'], 'osm'], layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': ['Open Sans Semibold'], 'text-size': 12 }, paint: { 'text-color': '#bff1ff', 'text-halo-color': '#000', 'text-halo-width': 1.6 } });
     clickable('buried'); clickable('buried-approx');
-    def({ id: 'buried', group: 'Rivers', label: 'Buried rivers (piped)', sub: 'San Juan de Dios under Calzada Independencia; culverts from OSM · dotted = route approximate', sw: ['dash', '#7fe3ff'], on: true, layers: ['buried-casing', 'buried', 'buried-approx', 'buried-label'] });
+    def({ id: 'buried', group: 'Ríos', label: 'Ríos enterrados (entubados)', sub: 'San Juan de Dios bajo la Calzada Independencia; tramos entubados de OSM · punteado = ruta aproximada', sw: ['dash', '#7fe3ff'], on: true, layers: ['buried-casing', 'buried', 'buried-approx', 'buried-label'] });
   }
   const route = byLayer(pts, 'route');
   if (route.features.length) {
     addPoints('route', route, '#ffffff', { stroke: '#000', radius: ['interpolate', ['linear'], ['zoom'], 6, 4, 12, 7] });
     map.addLayer({ id: 'route-label', type: 'symbol', source: 'route', minzoom: 6.5, layout: { 'text-field': ['get', 'name'], 'text-font': ['Open Sans Semibold'], 'text-size': 11, 'text-offset': [0.8, 0], 'text-anchor': 'left', 'text-optional': true }, paint: { 'text-color': '#fff', 'text-halo-color': '#000', 'text-halo-width': 1.4 } });
-    def({ id: 'route', group: 'Rivers', label: 'Santiago course to the Pacific', sub: 'dams, confluences, mouth', sw: ['dot', '#fff'], on: true, layers: ['route', 'route-label'] });
+    def({ id: 'route', group: 'Ríos', label: 'Curso del Santiago hasta el Pacífico', sub: 'presas, confluencias, desembocadura', sw: ['dot', '#fff'], on: true, layers: ['route', 'route-label'] });
   }
 
   /* pollution */
   const wq = byLayer(pts, 'wq');
   if (wq.features.length) {
     addPoints('wq', wq, ['match', ['get', 'semaforo'], 'ROJO', COLORS.bad, 'AMARILLO', COLORS.warn, 'VERDE', COLORS.ok, '#888']);
-    def({ id: 'wq', group: 'Pollution', label: 'Water quality stations', sub: 'CONAGUA RENAMECA traffic light; CEA 2022', sw: ['dot', COLORS.bad], on: true, layers: ['wq'], legend: [['Red', COLORS.bad], ['Yellow', COLORS.warn], ['Green', COLORS.ok], ['CEA study', '#888']] });
+    def({ id: 'wq', group: 'Contaminación', label: 'Estaciones de calidad del agua', sub: 'semáforo RENAMECA de CONAGUA; CEA 2022', sw: ['dot', COLORS.bad], on: true, layers: ['wq'], legend: [['Rojo', COLORS.bad], ['Amarillo', COLORS.warn], ['Verde', COLORS.ok], ['Estudio CEA', '#888']] });
   }
   const ind = byLayer(pts, 'industry');
   if (ind.features.length) {
@@ -373,12 +396,12 @@ map.on('load', async () => {
       'circle-radius': ['interpolate', ['linear'], ['zoom'], 7, ['+', 3, ['*', 1.2, ['get', 'size']]], 13, ['+', 6, ['*', 2, ['get', 'size']]]],
       'circle-color': COLORS.industry, 'circle-opacity': .85, 'circle-stroke-color': '#000', 'circle-stroke-width': 1.5 } });
     clickable('industry');
-    def({ id: 'industry', group: 'Pollution', label: 'Industry releasing to water', sub: 'SEMARNAT RETC 2004–2022, Greenpeace, IMTA; size = reported kg', sw: ['dot', COLORS.industry], on: true, layers: ['industry'] });
+    def({ id: 'industry', group: 'Contaminación', label: 'Industria que descarga al agua', sub: 'SEMARNAT RETC 2004–2022, Greenpeace, IMTA; tamaño = kg reportados', sw: ['dot', COLORS.industry], on: true, layers: ['industry'] });
   }
   const dis = byLayer(pts, 'discharge');
   if (dis.features.length) {
     addPoints('discharge', dis, '#8b4513', { stroke: '#ffe14d' });
-    def({ id: 'discharge', group: 'Pollution', label: 'Wastewater plants & outfalls', sub: 'Agua Prieta, El Ahogado, untreated outfalls', sw: ['dot', '#8b4513'], on: true, layers: ['discharge'] });
+    def({ id: 'discharge', group: 'Contaminación', label: 'Plantas de tratamiento y descargas', sub: 'Agua Prieta, El Ahogado, descargas sin tratar', sw: ['dot', '#8b4513'], on: true, layers: ['discharge'] });
   }
   const hot = byLayer(pts, 'hotspot');
   if (hot.features.length) {
@@ -386,7 +409,7 @@ map.on('load', async () => {
     map.addLayer({ id: 'hotspot', type: 'circle', source: 'hotspot', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 7, 5, 13, 10], 'circle-color': '#000', 'circle-stroke-color': COLORS.bad, 'circle-stroke-width': 4 } });
     map.addLayer({ id: 'hotspot-label', type: 'symbol', source: 'hotspot', minzoom: 9.5, layout: { 'text-field': ['get', 'short'], 'text-font': ['Open Sans Semibold'], 'text-size': 11, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-optional': true }, paint: { 'text-color': '#fff', 'text-halo-color': COLORS.bad, 'text-halo-width': 1.6 } });
     clickable('hotspot');
-    def({ id: 'hotspot', group: 'Pollution', label: 'Pollution hotspots', sub: 'Juanacatlán falls, El Ahogado, landfills…', sw: ['ring', COLORS.bad], on: true, layers: ['hotspot', 'hotspot-label'] });
+    def({ id: 'hotspot', group: 'Contaminación', label: 'Puntos críticos de contaminación', sub: 'Salto de Juanacatlán, El Ahogado, vertederos…', sw: ['ring', COLORS.bad], on: true, layers: ['hotspot', 'hotspot-label'] });
   }
 
   /* SIAPA / water infrastructure */
@@ -395,20 +418,20 @@ map.on('load', async () => {
     map.addSource('aqueduct', { type: 'geojson', data: aq });
     map.addLayer({ id: 'aqueduct', type: 'line', source: 'aqueduct', layout: { 'line-join': 'round' }, paint: { 'line-color': COLORS.supply, 'line-width': 3.5, 'line-dasharray': [1.2, 0.8], 'line-opacity': ['case', ['get', 'planned'], 0.45, 1] } });
     clickable('aqueduct');
-    def({ id: 'aqueduct', group: 'Water supply (SIAPA)', label: 'Aqueducts', sub: 'Chapala–GDL, Calderón, El Zapotillo; faint = planned; most routes sketched', sw: ['dash', COLORS.supply], on: true, layers: ['aqueduct'] });
+    def({ id: 'aqueduct', group: 'Abastecimiento de agua (SIAPA)', label: 'Acueductos', sub: 'Chapala–GDL, Calderón, El Zapotillo; tenue = planeado; la mayoría de las rutas son esquemáticas', sw: ['dash', COLORS.supply], on: true, layers: ['aqueduct'] });
   }
   const SUP = [
-    ['potab', 'Drinking-water plants', 'potabilizadoras', COLORS.supply, true],
-    ['source', 'Sources: dams, lake intake, well fields', 'Chapala, Calderón, El Zapotillo…', '#00e5ff', true],
-    ['ptar_small', 'Other wastewater plants', 'SIAPA / CEA small PTARs', '#b5651d', false],
-    ['tank', 'Tanks & cisterns', 'tanques de almacenamiento', '#9fc5ff', false],
-    ['well', 'Wells', 'pozos', '#c9b6ff', false],
-    ['fountain', 'Drinking fountains', 'bebederos', '#ffffff', false],
-    ['pump', 'Pumping stations', 'cárcamos, rebombeo, water works', '#7fffd4', false]];
+    ['potab', 'Plantas potabilizadoras', 'tratan el agua para beber', COLORS.supply, true],
+    ['source', 'Fuentes: presas, toma del lago, campos de pozos', 'Chapala, Calderón, El Zapotillo…', '#00e5ff', true],
+    ['ptar_small', 'Otras plantas de tratamiento', 'PTAR pequeñas de SIAPA / CEA', '#b5651d', false],
+    ['tank', 'Tanques y cisternas', 'almacenamiento de agua', '#9fc5ff', false],
+    ['well', 'Pozos', 'agua subterránea', '#c9b6ff', false],
+    ['fountain', 'Bebederos', 'agua potable en espacios públicos', '#ffffff', false],
+    ['pump', 'Estaciones de bombeo', 'cárcamos, rebombeo, instalaciones de agua', '#7fffd4', false]];
   for (const [id, label, sub, color, on] of SUP) {
     const fc = byLayer(pts, id); if (!fc.features.length) continue;
     addPoints(id, fc, color, { stroke: '#000', radius: id === 'potab' || id === 'source' ? ['interpolate', ['linear'], ['zoom'], 7, 5, 12, 9] : undefined });
-    def({ id, group: 'Water supply (SIAPA)', label, sub: `${sub} · ${fc.features.length}`, sw: ['dot', color], on, layers: [id] });
+    def({ id, group: 'Abastecimiento de agua (SIAPA)', label, sub: `${sub} · ${fc.features.length}`, sw: ['dot', color], on, layers: [id] });
   }
   const wet = byLayer(polys, 'wetland'), wetp = byLayer(pts, 'wetland');
   if (wet.features.length || wetp.features.length) {
@@ -417,7 +440,7 @@ map.on('load', async () => {
     map.addLayer({ id: 'wetland-line', type: 'line', source: 'wetland-poly', paint: { 'line-color': COLORS.wet, 'line-width': 2 } });
     clickable('wetland-fill');
     addPoints('wetland-pt', wetp, COLORS.wet, { stroke: '#000' });
-    def({ id: 'wetland', group: 'Water supply (SIAPA)', label: 'Wetlands (humedales)', sub: 'Ramsar sites, lagoons, built wetlands', sw: ['poly', COLORS.wet], on: true, layers: ['wetland-fill', 'wetland-line', 'wetland-pt'] });
+    def({ id: 'wetland', group: 'Abastecimiento de agua (SIAPA)', label: 'Humedales', sub: 'sitios Ramsar, lagunas, humedales construidos', sw: ['poly', COLORS.wet], on: true, layers: ['wetland-fill', 'wetland-line', 'wetland-pt'] });
   }
 
   /* Barranca de Huentitán */
@@ -429,21 +452,21 @@ map.on('load', async () => {
     clickable('hu-fill');
     addPoints('hu-pt', hup, '#7cff4f', { stroke: '#000' });
     map.addLayer({ id: 'hu-label', type: 'symbol', source: 'hu-pt', minzoom: 11, layout: { 'text-field': ['get', 'name'], 'text-font': ['Open Sans Semibold'], 'text-size': 11, 'text-offset': [0.8, 0], 'text-anchor': 'left', 'text-optional': true }, paint: { 'text-color': '#fff', 'text-halo-color': '#000', 'text-halo-width': 1.4 } });
-    def({ id: 'hu', group: 'Barranca de Huentitán', label: 'Barranca del Río Santiago', sub: 'protected area, viewpoints, Arcediano', sw: ['poly', '#7cff4f'], on: true, layers: ['hu-fill', 'hu-line', 'hu-pt', 'hu-label'] });
+    def({ id: 'hu', group: 'Barranca de Huentitán', label: 'Barranca del Río Santiago', sub: 'área protegida, miradores, Arcediano', sw: ['poly', '#7cff4f'], on: true, layers: ['hu-fill', 'hu-line', 'hu-pt', 'hu-label'] });
   }
-  def({ id: 'relief', group: 'Base map', label: 'Topography: relief shading', sub: 'mountains, canyons and valleys shaded from elevation data', sw: ['sat', ''], on: true, keep: true, layers: ['hillshade'] });
-  def({ id: 'terrain3d', group: 'Base map', label: 'Topography: 3D terrain', sub: 'tilts the map; drag with right mouse or two fingers to rotate', sw: ['sat', ''], on: false, keep: true, layers: [],
+  def({ id: 'relief', group: 'Mapa base', label: 'Topografía: relieve sombreado', sub: 'montañas, barrancas y valles según datos de elevación', sw: ['sat', ''], on: true, keep: true, layers: ['hillshade'] });
+  def({ id: 'terrain3d', group: 'Mapa base', label: 'Topografía: terreno en 3D', sub: 'inclina el mapa; arrastra con el botón derecho o con dos dedos para girar', sw: ['sat', ''], on: false, keep: true, layers: [],
     toggle: on => { map.setTerrain(on ? { source: 'dem3d', exaggeration: 1.6 } : null);
       const tilt = () => map.easeTo({ pitch: on ? Math.max(map.getPitch(), 60) : 0, duration: 1000 });
       // wait until the terrain tiles have loaded; tilting before that can crash MapLibre 5.6
       let n = 0; const wait = () => (map.isSourceLoaded('dem3d') || ++n > 30) ? tilt() : setTimeout(wait, 300); wait(); } });
-  def({ id: 'ref', group: 'Base map', label: 'Place names & borders', sub: 'Esri reference overlay', sw: ['sat', ''], on: false, layers: ['ref'] });
+  def({ id: 'ref', group: 'Mapa base', label: 'Nombres de lugares y fronteras', sub: 'capa de referencia de Esri', sw: ['sat', ''], on: false, layers: ['ref'] });
 
   // keep point layers on top of polygons
-  ['mxr', 'rivers-casing', 'rivers', 'rivers-urban', 'buried-casing', 'buried', 'buried-approx', 'mxr-label', 'rivers-label', 'buried-label'].forEach(l => map.getLayer(l) && map.moveLayer(l));
+  ['mxr', 'rivers-casing', 'rivers', 'rivers-urban', 'buried-casing', 'buried', 'buried-approx', 'mxr-label', 'rivers-label', 'main-label', 'buried-label'].forEach(l => map.getLayer(l) && map.moveLayer(l));
   ['aqueduct', 'route', 'route-label', 'wq', 'discharge', 'industry', 'hotspot', 'hotspot-label', 'potab', 'source', 'hu-pt', 'hu-label', 'wetland-pt'].forEach(l => map.getLayer(l) && map.moveLayer(l));
 
-  buildLayerList(); buildStory(); buildChapala(); buildFacts(); homeView(false);
+  buildLayerList(); buildStory(); buildChapala(); buildFacts(); buildRank(ranking); homeView(false);
   document.getElementById('credits').textContent = INFO.credits || '';
 });
 
@@ -462,7 +485,7 @@ function buildLayerList() {
 function buildStory() {
   const box = document.getElementById('story'); const st = INFO.story || [];
   box.innerHTML = st.map((c, i) => `<div class="chap" id="chap-${i}"><button type="button" data-i="${i}"><b>${i + 1}/${st.length}</b>${esc(c.title)}</button>
-    <div class="txt"><div class="pager">${i ? `<button type="button" data-i="${i - 1}">← Previous</button>` : ''}${i < st.length - 1 ? `<button type="button" data-i="${i + 1}">Next →</button>` : '<button type="button" data-facts="1">Key facts →</button>'}</div>
+    <div class="txt"><div class="pager">${i ? `<button type="button" data-i="${i - 1}">← Anterior</button>` : ''}${i < st.length - 1 ? `<button type="button" data-i="${i + 1}">Siguiente →</button>` : '<button type="button" data-facts="1">Datos clave →</button>'}</div>
       ${c.text.map(t => `<p>${esc(t)}</p>`).join('')}${c.src ? `<p class="src">${esc(c.src)}</p>` : ''}</div></div>`).join('');
   box.querySelectorAll('button[data-i]').forEach(b => b.addEventListener('click', () => goChap(+b.dataset.i)));
   box.querySelectorAll('button[data-facts]').forEach(b => b.addEventListener('click', () => { showTab('t-facts'); goFact(0); }));
@@ -471,9 +494,11 @@ function buildStory() {
 const JALISCO = [[-105.75, 18.9], [-101.45, 22.8]];
 // bring an item's title to the top of its scrolling panel (without scrolling the page)
 function panelScrollTo(el) { const box = el.closest('.body'); box.scrollTo({ top: box.scrollTop + el.getBoundingClientRect().top - box.getBoundingClientRect().top - 8, behavior: 'smooth' }); }
+// story stops leave their padding on the map, and fitBounds would add its own on top: clear it first
+function fitMap(box, opts) { map.stop(); map.setPadding({ top: 0, bottom: 0, left: 0, right: 0 }); map.fitBounds(box, opts); }
 function homeView(animate) {
   const narrow = innerWidth < 760;
-  map.fitBounds(JALISCO, { bearing: 0, pitch: tilted(0), padding: narrow ? { top: 20, left: 20, right: 20, bottom: innerHeight * 0.55 + 20 } : { top: 40, bottom: 40, right: 60, left: 440 }, duration: animate ? 1800 : 0 });
+  fitMap(JALISCO, { bearing: 0, pitch: tilted(0), padding: narrow ? { top: 20, left: 20, right: 20, bottom: innerHeight * 0.55 + 20 } : { top: 40, bottom: 40, right: 60, left: 440 }, duration: animate ? 1800 : 0 });
 }
 function goChap(i, first) {
   const c = INFO.story[i]; closeInfo();
@@ -484,16 +509,16 @@ function goChap(i, first) {
   const narrow = innerWidth < 760;
   const opts = { center: c.center, zoom: c.zoom - (narrow ? 0.8 : 0), padding: narrow ? { bottom: innerHeight * 0.5 } : { left: 420 }, pitch: tilted(c.pitch), bearing: c.bearing || 0, duration: first ? 0 : 2200, essential: true };
   first ? map.jumpTo(opts) : map.flyTo(opts);
-  document.getElementById('stamp').textContent = c.stamp || 'Click any river, point or area for details and sources.';
+  document.getElementById('stamp').textContent = c.stamp || 'Haz clic en un río, punto o área para ver detalles y fuentes.';
 }
 function buildFacts() {
   const F = INFO.facts || [];
-  document.querySelector('#t-facts small').textContent = F.length + ' facts';
+  document.querySelector('#t-facts small').textContent = F.length + ' datos';
   document.getElementById('facts').innerHTML = F.map((f, i) => `<li id="fact-${i}"><button type="button" data-i="${i}"><b>${i + 1}/${F.length} · ${esc(f.year)}</b><span>${esc(f.title || f.fact.slice(0, 60))}</span></button>
-    <div class="txt"><div class="pager">${i ? `<button type="button" data-i="${i - 1}">← Previous</button>` : ''}${i < F.length - 1 ? `<button type="button" data-i="${i + 1}">Next →</button>` : ''}</div>
+    <div class="txt"><div class="pager">${i ? `<button type="button" data-i="${i - 1}">← Anterior</button>` : ''}${i < F.length - 1 ? `<button type="button" data-i="${i + 1}">Siguiente →</button>` : ''}</div>
       <p class="place">📍 ${esc(f.place || '')}</p>
-      ${f.img ? `<figure><img src="${esc(f.img)}" alt="${esc(f.img_alt || f.title || '')}" loading="lazy"><figcaption>${esc(f.img_credit || '')}${f.img_page ? ` <a href="${esc(f.img_page)}" target="_blank" rel="noopener">Photo page</a>` : ''}</figcaption></figure>` : ''}
-      <p>${esc(f.fact)}</p><a class="src" href="${esc(f.source)}" target="_blank" rel="noopener">Source: ${esc(new URL(f.source).hostname.replace(/^www[.]/, ''))}</a></div></li>`).join('');
+      ${f.img ? `<figure><img src="${esc(f.img)}" alt="${esc(f.img_alt || f.title || '')}" loading="lazy"><figcaption>${esc(f.img_credit || '')}${f.img_page ? ` <a href="${esc(f.img_page)}" target="_blank" rel="noopener">Página de la foto</a>` : ''}</figcaption></figure>` : ''}
+      <p>${esc(f.fact)}</p><a class="src" href="${esc(f.source)}" target="_blank" rel="noopener">Fuente: ${esc(new URL(f.source).hostname.replace(/^www[.]/, ''))}</a></div></li>`).join('');
   document.getElementById('facts').querySelectorAll('button[data-i]').forEach(b => b.addEventListener('click', () => goFact(+b.dataset.i)));
 }
 let factPin = null;
@@ -512,82 +537,72 @@ function goFact(i) {
   if (f.zoom >= 11.5) factPin.setLngLat(f.pt).addTo(map); else factPin.remove();
   document.getElementById('stamp').textContent = (f.place || '') + ' · ' + f.year;
 }
-/* ---------- air pollution over time (NASA GIBS satellite / reanalysis tiles) ---------- */
-const AIR = {
-  aot: { label: 'Haze, smoke and dust (aerosols) · monthly 1980–2026', layer: 'MERRA2_Total_Aerosol_Optical_Thickness_550nm_Extinction_Monthly', tms: 'GoogleMapsCompatible_Level6',
-    step: 'month', from: '1980-01', to: '2026-09', start: '2026-04', ramp: ['#ffffe5', '#fec654', '#f88c22', '#d65808', '#662506'], lo: 'clear air', hi: 'thick haze',
-    note: 'How much sunlight is blocked by particles in the air (aerosol optical thickness, 550 nm). Spring peaks are smoke from fires and dry-season dust. NASA MERRA-2 reanalysis, about 50 km per pixel.' },
-  co: { label: 'Carbon monoxide near the ground · monthly 2000–2024', layer: 'MOPITT_CO_Monthly_Surface_Mixing_Ratio_Day', tms: 'GoogleMapsCompatible_Level6',
-    step: 'month', from: '2000-04', to: '2024-11', start: '2024-04', ramp: ['#4040ff', '#a0a0ff', '#ffffff', '#ffa0a0', '#ff2020'], lo: 'less', hi: 'more',
-    note: 'Carbon monoxide from traffic, industry and burning. NASA Terra MOPITT satellite, monthly daytime average, about 100 km per pixel.' },
-  no2: { label: 'Nitrogen dioxide (traffic and industry) · daily 2018–2026', layer: 'TROPOMI_L2_Nitrogen_Dioxide_Tropospheric_Column', tms: 'GoogleMapsCompatible_Level6',
-    step: 'day', from: '2018-05-06', to: '2026-11-13', start: '2026-04-15', ramp: ['#ffffa0', '#ffe080', '#ffc040', '#ff8020', '#800000'], lo: 'less', hi: 'more',
-    note: 'NO₂ from engines and factories, one satellite pass a day (ESA Sentinel-5P TROPOMI via NASA). Clouds leave gaps on some days; the play button jumps a week at a time.' }
-};
-const airDates = ds => {
-  const out = [];
-  if (ds.step === 'month') {
-    let [y, m] = ds.from.split('-').map(Number); const [y1, m1] = ds.to.split('-').map(Number);
-    while (y < y1 || (y === y1 && m <= m1)) { out.push(`${y}-${String(m).padStart(2, '0')}-01`); if (++m > 12) { m = 1; y++; } }
-  } else {
-    for (let d = new Date(ds.from + 'T00:00Z'), e = new Date(ds.to + 'T00:00Z'); d <= e; d.setUTCDate(d.getUTCDate() + 1)) out.push(d.toISOString().slice(0, 10));
-  }
-  return out;
-};
-const airUrl = (ds, t) => `https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/${ds.layer}/default/${t}/${ds.tms}/{z}/{y}/{x}.png`;
-let airDs = null, airList = [], airTimer = null;
-function airSet(i) {
-  const t = airList[i]; document.getElementById('air-t').value = i;
-  document.getElementById('air-date').textContent = airDs.step === 'month' ? new Date(t + 'T00:00Z').toLocaleDateString('en', { month: 'short', year: 'numeric', timeZone: 'UTC' }) : t;
-  const src = map.getSource('air');
-  if (src) src.setTiles([airUrl(airDs, t)]);
-  else {
-    map.addSource('air', { type: 'raster', tiles: [airUrl(airDs, t)], tileSize: 256, maxzoom: 6, attribution: 'Air quality: NASA GIBS / Worldview (MERRA-2, MOPITT, Sentinel-5P TROPOMI)' });
-    map.addLayer({ id: 'air', type: 'raster', source: 'air', paint: { 'raster-opacity': 0.7, 'raster-resampling': 'linear', 'raster-fade-duration': 0 } }, 'ref');
-  }
-}
-function airPick(key) {
-  airDs = AIR[key]; airList = airDates(airDs);
-  const r = document.getElementById('air-t'); r.min = 0; r.max = airList.length - 1;
-  document.getElementById('air-ramp').style.background = airDs.ramp ? `linear-gradient(90deg,${airDs.ramp.join(',')})` : 'linear-gradient(90deg,#2b0a57,#3b5fd9,#2fb5c9,#a5e05a,#ffe14d,#ff7f1f,#d7191c)';
-  document.getElementById('air-lo').textContent = airDs.lo; document.getElementById('air-hi').textContent = airDs.hi;
-  document.getElementById('air-note').textContent = airDs.note;
-  const s = airList.findIndex(t => t.startsWith(airDs.start)); airSet(s < 0 ? airList.length - 1 : s);
-}
-function airStop() { clearInterval(airTimer); airTimer = null; const b = document.getElementById('air-play'); b.textContent = '▶'; b.setAttribute('aria-label', 'Play'); }
-(function airInit() {
-  const sel = document.getElementById('air-ds');
-  sel.innerHTML = Object.entries(AIR).map(([k, d]) => `<option value="${k}">${esc(d.label)}</option>`).join('');
-  sel.addEventListener('change', () => { airStop(); airPick(sel.value); });
-  document.getElementById('air-t').addEventListener('input', e => { airStop(); airSet(+e.target.value); });
-  document.getElementById('air-play').addEventListener('click', e => {
-    if (airTimer) return airStop();
-    e.currentTarget.textContent = '❚❚'; e.currentTarget.setAttribute('aria-label', 'Pause');
-    const jump = airDs.step === 'day' ? 7 : 1;
-    airTimer = setInterval(() => { const i = +document.getElementById('air-t').value + jump; airSet(i >= airList.length ? 0 : i); }, 900);
-  });
-  document.getElementById('air-btn').addEventListener('click', e => {
-    if (!map.isStyleLoaded() && !map.getLayer('ref')) return;
-    const on = e.currentTarget.getAttribute('aria-pressed') !== 'true';
-    e.currentTarget.setAttribute('aria-pressed', on); document.getElementById('air').hidden = !on;
-    if (on) { if (!airDs) airPick('aot'); else map.setLayoutProperty('air', 'visibility', 'visible'); if (map.getZoom() > 8) homeView(true); }
-    else { airStop(); if (map.getLayer('air')) map.setLayoutProperty('air', 'visibility', 'none'); }
-  });
-})();
 function showTab(id) { document.getElementById(id).click(); }
 document.getElementById('to-facts').addEventListener('click', () => { showTab('t-facts'); goFact(0); });
+
+/* ---------- rivers of Mexico, most polluted to cleanest ---------- */
+const BANDS = [[65, '#a50026', 'Muy contaminado'], [50, '#f46d43', 'Contaminado'], [35, '#fee08b', 'Intermedio'], [20, '#a6d96a', 'Poco contaminado'], [0, '#1a9850', 'Más sano']];
+const band = v => BANDS.find(b => v >= b[0]);
+const MEXICO = [[-117.2, 14.4], [-86.7, 32.8]];
+let RANK = null, saved = null;
+function buildRank(d) {
+  if (!d) { document.getElementById('rank-intro').innerHTML = '<p>La clasificación no está disponible.</p>'; return; }
+  RANK = d.rivers; const N = RANK.length, at = n => RANK.findIndex(r => r.name === n) + 1;
+  const part = s => { const p = RANK.find(r => r.name === 'Río Santiago').pts.filter(p => p[5] === s); return Math.round(p.reduce((a, p) => a + p[4], 0) / p.length); };
+  document.querySelector('#t-rank small').textContent = N + ' ríos';
+  document.getElementById('rank-intro').innerHTML = `<p>${N} ríos, del más contaminado al más sano. El Lerma ocupa el lugar ${at('Río Lerma')} y el Santiago, el ${at('Río Santiago')}, aunque su promedio esconde dos realidades: ${part('Jalisco')} de 100 en Jalisco y ${part('Nayarit')} en Nayarit. Haz clic en un río para verlo en el mapa.</p>
+    <div class="rank-key" style="margin:10px 0">${BANDS.map(b => `<span><i style="background:${b[1]}"></i>${b[2]}</span>`).join('')}</div>
+    <details class="how"><summary>Cómo se calculó</summary>
+      <p>El orden es un cálculo propio con datos oficiales de CONAGUA (${esc(d.period)}); CONAGUA no publica una lista de ríos ordenada.</p>
+      <p>Cada estación recibe de 0 (excelente) a 100 (fuertemente contaminada) según la clase oficial de cinco medidas: materia orgánica (DBO y DQO), sólidos suspendidos, coliformes fecales y E. coli. El número de cada río es el promedio de sus estaciones, y los colores son rangos nuestros.</p>
+      <p>Solo aparecen ríos con ${d.min} estaciones o más; muchos ríos del país no tienen suficientes. No mide metales pesados ni otros tóxicos industriales, y un río puede estar limpio en un tramo y contaminado en otro.</p>
+      <p>«En rojo» cuenta las estaciones que incumplen en el semáforo de CONAGUA, que es más estricto: basta una medida grave.</p>
+      <p><a href="${esc(d.source)}" target="_blank" rel="noopener">Fuente: CONAGUA, Indicadores de calidad del agua</a></p></details>`;
+  document.getElementById('rank').innerHTML = RANK.map((r, i) => `<li id="rank-${i}"><button type="button" data-i="${i}"><span class="n">${i + 1}</span><i style="background:${band(r.idx)[1]}" aria-hidden="true"></i><span><strong>${esc(r.name)}</strong><small>${esc(r.states.join(', '))} · ${r.red} de ${r.n} estaciones en rojo</small></span><span class="v" title="${band(r.idx)[2]}">${Math.round(r.idx)}</span></button></li>`).join('');
+  document.querySelectorAll('#rank button').forEach(b => b.addEventListener('click', () => goRank(+b.dataset.i)));
+  const fc = features => ({ type: 'FeatureCollection', features }), P = (c, p) => ({ type: 'Feature', properties: p, geometry: { type: 'Point', coordinates: c } });
+  const mid = r => { const m = k => r.pts.map(p => p[k]).sort((a, b) => a - b)[r.pts.length >> 1], x = m(0), y = m(1); return r.pts.reduce((a, b) => Math.hypot(b[0] - x, b[1] - y) < Math.hypot(a[0] - x, a[1] - y) ? b : a).slice(0, 2); };
+  map.addSource('rank', { type: 'geojson', data: fc(RANK.flatMap((r, i) => r.pts.map(p => P([p[0], p[1]], { i, color: band(p[4])[1], name: r.name, kind: 'Lugar ' + (i + 1) + ' de ' + N + ' · ' + band(r.idx)[2], semaforo: p[3],
+    rows: JSON.stringify([['Estación', p[2]], ['Índice de la estación', p[4] + ' de 100'], ['Promedio del río', Math.round(r.idx) + ' de 100'], ['Estaciones', `${r.red} en rojo, ${r.yellow} en amarillo, ${r.green} en verde`], ['Estados', r.states.join(', ')]]), src: JSON.stringify([d.source]) })))) });
+  map.addSource('rank-lab', { type: 'geojson', data: fc(RANK.map((r, i) => P(mid(r), { i, t: (i + 1) + ' · ' + r.name }))) });
+  const none = { visibility: 'none' };
+  map.addLayer({ id: 'rank-pt', type: 'circle', source: 'rank', layout: none, paint: { 'circle-color': ['get', 'color'], 'circle-stroke-color': '#000', 'circle-stroke-width': 1, 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4, 4, 9, 8] } });
+  map.addLayer({ id: 'rank-label', type: 'symbol', source: 'rank-lab', layout: { ...none, 'symbol-sort-key': ['get', 'i'], 'text-field': ['get', 't'], 'text-font': ['Open Sans Semibold'], 'text-size': 12, 'text-offset': [0, 1], 'text-anchor': 'top', 'text-padding': 4 }, paint: { 'text-color': '#fff', 'text-halo-color': '#000', 'text-halo-width': 1.6 } });
+  clickable('rank-pt');
+}
+function fit(box, dur, max) { fitMap(box, { bearing: 0, pitch: tilted(0), maxZoom: max || 10, duration: dur, padding: innerWidth < 760 ? { top: 60, left: 30, right: 60, bottom: innerHeight * 0.55 + 20 } : { top: 70, bottom: 60, right: 80, left: 450 } }); }
+function pickRank(i) {
+  document.querySelectorAll('#rank li').forEach((el, k) => k === i ? el.setAttribute('aria-current', 'true') : el.removeAttribute('aria-current'));
+  const f = a => i == null ? 1 : ['case', ['==', ['get', 'i'], i], 1, a];
+  map.setPaintProperty('rank-pt', 'circle-opacity', f(.25)); map.setPaintProperty('rank-pt', 'circle-stroke-opacity', f(.25)); map.setPaintProperty('rank-label', 'text-opacity', f(0));
+}
+function goRank(i) {
+  const r = RANK[i], x = r.pts.map(p => p[0]), y = r.pts.map(p => p[1]); closeInfo(); pickRank(i);
+  fit([[Math.min(...x), Math.min(...y)], [Math.max(...x), Math.max(...y)]], 1800);
+  document.getElementById('stamp').textContent = `${r.name}: lugar ${i + 1} de ${RANK.length}, ${band(r.idx)[2].toLowerCase()}. Haz clic en un punto para ver la estación.`;
+}
+// the tab swaps the Guadalajara layers for the national ones, and puts them back on the way out
+function rankMode(on) {
+  if (!RANK || on === !!saved) return; closeInfo();
+  if (on) { saved = CAT.map(e => e.on); CAT.forEach(e => { if (!e.keep) setVis(e, false); }); setVis(CAT.find(e => e.id === 'mxr'), true); }
+  else { CAT.forEach((e, k) => setVis(e, saved[k])); saved = null; }
+  ['rank-pt', 'rank-label'].forEach(l => map.setLayoutProperty(l, 'visibility', on ? 'visible' : 'none')); pickRank(null);
+  if (on && map.getLayer('mxr-label')) map.setLayoutProperty('mxr-label', 'visibility', 'none');
+  document.getElementById('stamp').textContent = on ? 'Cada punto es una estación de CONAGUA; el color indica qué tan contaminada está el agua ahí.' : 'Haz clic en un río, punto o área para ver detalles y fuentes.';
+  on ? fit(MEXICO, 1800) : homeView(true);
+}
 
 /* ---------- Chapala ---------- */
 function buildChapala() {
   const c = INFO.chapala; const box = document.getElementById('chapala');
-  if (!c) { box.innerHTML = '<p>Chapala data not available.</p>'; return; }
+  if (!c) { box.innerHTML = '<p>Los datos de Chapala no están disponibles.</p>'; return; }
   const L = c.latest || {};
-  box.innerHTML = `<h2>Lake Chapala</h2><p>${esc(c.intro || '')}</p>
+  box.innerHTML = `<h2>Lago de Chapala</h2><p>${esc(c.intro || '')}</p>
     <div class="stats">
-      <div><b>${L.cota ?? '–'}</b>gauge level (cota) on ${esc(L.date || '')} · ≈${L.cota ? (L.cota + 1426).toFixed(1) : ''} m a.s.l.</div>
-      <div><b>${L.pct != null ? L.pct + '%' : '–'}</b>of capacity${L.vol != null ? ` · ${L.vol.toLocaleString('en')} hm³` : ''}</div>
-      <div><b>${c.max_cota ?? '–'}</b>maximum ordinary level${c.max_vol ? ` (${c.max_vol.toLocaleString('en')} hm³)` : ''}</div>
-      <div><b>${esc(c.min_label || '–')}</b>${esc(c.min_note || 'historic low')}</div>
+      <div><b>${L.cota ?? '–'}</b>cota del lago el ${L.date ? new Date(L.date + 'T00:00Z').toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : ''} · ≈${L.cota ? (L.cota + 1426).toFixed(1) : ''} m s. n. m.</div>
+      <div><b>${L.pct != null ? L.pct + '%' : '–'}</b>de su capacidad${L.vol != null ? ` · ${L.vol.toLocaleString('es-MX')} hm³` : ''}</div>
+      <div><b>${c.max_cota ?? '–'}</b>nivel máximo ordinario${c.max_vol ? ` (${c.max_vol.toLocaleString('es-MX')} hm³)` : ''}</div>
+      <div><b>${esc(c.min_label || '–')}</b>${esc(c.min_note || 'mínimo histórico')}</div>
     </div>
     <div class="chart" id="chap-chart"></div>
     <p class="mono">${esc(c.series_note || '')}</p>
@@ -606,23 +621,24 @@ function drawChart(el, c, L) {
   const line = k => { let p = '', pen = false, prev = null; for (const d of s) { if (d[k] == null || (prev != null && d.year - prev > 1)) pen = false; if (d[k] != null) { p += (pen ? 'L' : 'M') + X(d.year + (k === 'max' ? .8 : .4)).toFixed(1) + ',' + Y(d[k]).toFixed(1); pen = true; prev = d.year; } } return p; };
   const band = s.filter(d => d.min != null && d.max != null);
   let g = '';
-  for (let v = y0; v <= y1; v++) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e3e3e3"/><text x="${m.l - 4}" y="${Y(v) + 3}" text-anchor="end">${v}</text>`;
+  for (let v = y0; v <= y1; v++) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#d9dcff"/><text x="${m.l - 4}" y="${Y(v) + 3}" text-anchor="end">${v}</text>`;
   for (let v = Math.ceil(x0 / 20) * 20; v <= x1; v += 20) g += `<text x="${X(v)}" y="${H - 8}" text-anchor="middle">${v}</text>`;
   const lo = s.filter(d => d.min != null).reduce((a, b) => b.min < a.min ? b : a);
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Lake Chapala yearly minimum and maximum level, 1900 to 2026">${g}
-    <line x1="${m.l}" x2="${W - m.r}" y1="${Y(c.max_cota)}" y2="${Y(c.max_cota)}" stroke="#000" stroke-dasharray="4 3"/><text x="${m.l + 4}" y="${Y(c.max_cota) - 4}">max ordinary ${c.max_cota}</text>
-    <path d="${line('max')}" fill="none" stroke="#2f7bff" stroke-width="1.4"/>
-    <path d="${line('min')}" fill="none" stroke="#000" stroke-width="1.6"/>
-    ${(c.spots || []).map(d => `<circle cx="${X(d.year)}" cy="${Y(d.cota)}" r="2.5" fill="#fff" stroke="#000"/>`).join('')}
-    <circle cx="${X(lo.year)}" cy="${Y(lo.min)}" r="4" fill="#d7191c"/><text x="${X(lo.year) + 6}" y="${Y(lo.min) + 4}">${lo.year} low ${lo.min}</text>
-    ${L.cota ? `<circle cx="${X(2026.9)}" cy="${Y(L.cota)}" r="4" fill="#2f7bff" stroke="#000"/><text x="${X(2026.9) - 6}" y="${Y(L.cota) + 14}" text-anchor="end">now ${L.cota}</text>` : ''}</svg>
-    <div class="chips"><span><i style="background:#000"></i>dry-season minimum</span><span><i style="background:#2f7bff"></i>rainy-season maximum</span><span><i style="background:#fff"></i>spot reading</span></div>`;
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Nivel mínimo y máximo anual del Lago de Chapala, de 1900 a 2026">${g}
+    <line x1="${m.l}" x2="${W - m.r}" y1="${Y(c.max_cota)}" y2="${Y(c.max_cota)}" stroke="#0000ff" stroke-dasharray="4 3"/><text x="${m.l + 4}" y="${Y(c.max_cota) - 4}">máximo ordinario ${c.max_cota}</text>
+    <path d="${line('max')}" fill="none" stroke="#7aa2ff" stroke-width="1.4"/>
+    <path d="${line('min')}" fill="none" stroke="#0000ff" stroke-width="1.6"/>
+    ${(c.spots || []).map(d => `<circle cx="${X(d.year)}" cy="${Y(d.cota)}" r="2.5" fill="#fff" stroke="#0000ff"/>`).join('')}
+    <circle cx="${X(lo.year)}" cy="${Y(lo.min)}" r="4" fill="#d7191c"/><text x="${X(lo.year) + 6}" y="${Y(lo.min) + 4}">mínimo de ${lo.year}: ${lo.min}</text>
+    ${L.cota ? `<circle cx="${X(2026.9)}" cy="${Y(L.cota)}" r="4" fill="#0000ff" stroke="#fff"/><text x="${X(2026.9) - 6}" y="${Y(L.cota) + 14}" text-anchor="end">hoy ${L.cota}</text>` : ''}</svg>
+    <div class="chips"><span><i style="background:#0000ff"></i>mínimo en temporada seca</span><span><i style="background:#7aa2ff"></i>máximo en temporada de lluvias</span><span><i style="background:#fff"></i>lectura puntual</span></div>`;
 }
 
 /* ---------- tabs ---------- */
 document.querySelectorAll('[role=tab]').forEach(t => t.addEventListener('click', () => {
   document.querySelectorAll('[role=tab]').forEach(o => { const on = o === t; o.setAttribute('aria-selected', on); document.getElementById(o.getAttribute('aria-controls')).hidden = !on; });
   if (t.id !== 't-facts' && factPin) factPin.remove();
+  rankMode(t.id === 't-rank');
   if (t.id === 't-chapala') map.flyTo({ center: [-103.05, 20.24], zoom: 9.4, pitch: tilted(0), bearing: 0, duration: 1800 });
 }));
 </script>

@@ -1,0 +1,893 @@
+# Spanish text for the site: English line from the research data, then its translation indented with a tab.
+Río San Juan de Dios (buried 1909)
+	Río San Juan de Dios (enterrado en 1909)
+Río San Juan de Dios (buried, route approximate)
+	Río San Juan de Dios (enterrado, ruta aproximada)
+Buried river · under Calzada Independencia
+	Río enterrado · bajo la Calzada Independencia
+Buried river · route approximate
+	Río enterrado · ruta aproximada
+Buried river · culvert mapped in OpenStreetMap
+	Río enterrado · tramo entubado según OpenStreetMap
+Piped (embovedado) from 1909; runs under Calzada Independencia; open channel in the median of Av. Normalistas; rises at Parque Agua Azul. The city's founding river: it rose at Agua Azul and ran through the centre past the Mercado San Juan de Dios. Today it is a sewer-and-storm collector you cannot see.
+	Embovedado desde 1909; corre bajo la Calzada Independencia, con un canal abierto en el camellón de Av. Normalistas; nace en el Parque Agua Azul. Es el río fundacional de la ciudad: nacía en Agua Azul y cruzaba el centro junto al Mercado San Juan de Dios. Hoy es un colector de drenaje y aguas pluviales que no se ve.
+Exact underground route between the Mercado San Juan de Dios and the open channel near Av. de los Normalistas is not mapped; drawn as a straight line. Piped (embovedado) from 1909; runs under Calzada Independencia; open channel in the median of Av. Normalistas; rises at Parque Agua Azul. The city's founding river: it rose at Agua Azul and ran through the centre past the Mercado San Juan de Dios. Today it is a sewer-and-storm collector you cannot see.
+	No existe un mapa de la ruta subterránea exacta entre el Mercado San Juan de Dios y el canal abierto cerca de Av. de los Normalistas; aquí se dibuja como línea recta. Embovedado desde 1909; corre bajo la Calzada Independencia; nace en el Parque Agua Azul. Es el río fundacional de la ciudad; hoy es un colector de drenaje y aguas pluviales que no se ve.
+Route: Calzada Independencia, © OpenStreetMap contributors (ODbL)
+	Ruta: Calzada Independencia, © colaboradores de OpenStreetMap (ODbL)
+INEGI Marco Geoestadístico 2022 (via github.com/PhantomInsights/mexico-geojson)
+	INEGI, Marco Geoestadístico 2022 (vía github.com/PhantomInsights/mexico-geojson)
+Natural Earth 10m rivers (public domain), naturalearthdata.com
+	Natural Earth, ríos 10m (dominio público), naturalearthdata.com
+OpenStreetMap contributors (ODbL)
+	Colaboradores de OpenStreetMap (ODbL)
+CONAGUA id
+	Clave CONAGUA
+Availability (DOF 21 de septiembre de 2020)
+	Disponibilidad (DOF, 21 de septiembre de 2020)
+Class
+	Clasificación
+Sub-region
+	Subregión
+Area
+	Superficie
+Status
+	Estado actual
+Capacity
+	Capacidad
+Capacity note
+	Nota sobre la capacidad
+Length
+	Longitud
+Year
+	Año
+Route
+	Trazo
+INEGI key (CVEGEO)
+	Clave INEGI (CVEGEO)
+State
+	Estado
+Municipality
+	Municipio
+Activity
+	Actividad
+Receiving water
+	Cuerpo receptor
+Years releasing to water
+	Años con descargas al agua
+Released to water 2004–22
+	Descargado al agua 2004–22
+Sent to sewer 2004–22
+	Enviado al drenaje 2004–22
+Location
+	Ubicación
+Network
+	Red
+Water body
+	Cuerpo de agua
+Data
+	Datos
+Failing
+	Parámetros que incumple
+BOD₅ mg/L
+	DBO₅ mg/L
+COD mg/L
+	DQO mg/L
+TSS mg/L
+	SST mg/L
+Fecal coliforms MPN/100 mL
+	Coliformes fecales NMP/100 mL
+E. coli MPN/100 mL
+	E. coli NMP/100 mL
+Toxicity Vibrio (UT)
+	Toxicidad Vibrio (UT)
+Toxicity Daphnia (UT)
+	Toxicidad Daphnia (UT)
+Dissolved O₂ %
+	Oxígeno disuelto %
+Priority points (CEA)
+	Puntos de prioridad (CEA)
+Location note
+	Nota sobre la ubicación
+Type
+	Tipo
+Operator
+	Operador
+Design capacity
+	Capacidad de diseño
+Reported flow
+	Caudal reportado
+Receives
+	Descarga en
+Operating since
+	En operación desde
+Installed capacity
+	Capacidad instalada
+Water source
+	Fuente de agua
+Opened
+	Inauguración
+Treated 2021
+	Agua tratada en 2021
+Share of supply
+	Parte del abastecimiento
+Designated
+	Designación
+State (Jalisco, SEMADET)
+	Estatal (Jalisco, SEMADET)
+Threats
+	Amenazas
+Arcediano dam
+	Presa de Arcediano
+Availability 2023
+	Disponibilidad 2023
+Availability 2018
+	Disponibilidad 2018
+Recharge
+	Recarga
+Concessioned (VCAS)
+	Concesionado (VCAS)
+Mean natural runoff
+	Escurrimiento natural medio
+Basin
+	Cuenca
+Nuevo Acueducto Calderón–San Gaspar (parallel line)
+	Nuevo Acueducto Calderón–San Gaspar (línea paralela)
+El Zapotillo – El Salto conduction (Sistema Río Verde → Guadalajara)
+	Conducción El Zapotillo – El Salto (Sistema Río Verde → Guadalajara)
+Aqueduct · route sketched between endpoints
+	Acueducto · ruta esquemática entre sus extremos
+Planned aqueduct · route sketched between endpoints
+	Acueducto planeado · ruta esquemática entre sus extremos
+Pumping station on the north shore of Lake Chapala (km 0, 1526 m) → 26 km rising main to Caja Cambio de Régimen (km 25.9, 1608 m) → gravity to Tanque de Entrega Cerro del Cuatro (km 42.3) → Caja Enlace → PP1 Miravalle (km 48.1); also feeds PP2 Las Huertas.
+	Estación de bombeo en la ribera norte del Lago de Chapala (km 0, 1526 m) → 26 km de línea de impulsión hasta la Caja Cambio de Régimen (km 25.9, 1608 m) → por gravedad al Tanque de Entrega Cerro del Cuatro (km 42.3) → Caja Enlace → PP1 Miravalle (km 48.1); también alimenta la PP2 Las Huertas.
+Lake water enters Río Santiago at Ocotlán (Planta de Bombeo Ocotlán), flows to Presa derivadora Corona (Poncitlán), then Canal de Atequiza → Presa La Calera / Canal Las Pintas → PB1/PB2 → PP1 Miravalle.
+	El agua del lago entra al Río Santiago en Ocotlán (Planta de Bombeo Ocotlán), corre hasta la Presa derivadora Corona (Poncitlán) y sigue por el Canal de Atequiza → Presa La Calera / Canal Las Pintas → PB1/PB2 → PP1 Miravalle.
+Gravity line from Presa Calderón (Acatic/Zapotlanejo) to PP3 San Gaspar, crossing the Río Santiago.
+	Línea por gravedad de la Presa Calderón (Acatic/Zapotlanejo) a la PP3 San Gaspar, cruzando el Río Santiago.
+Pumps Río Verde water (incl. El Zapotillo releases) from Presa El Salto (Valle de Guadalupe) to Presa La Red, which spills down the Río Calderón to Presa Calderón.
+	Bombea agua del Río Verde (incluidas las extracciones de El Zapotillo) desde la Presa El Salto (Valle de Guadalupe) hasta la Presa La Red, que vierte por el Río Calderón hacia la Presa Calderón.
+26 km rising main + 16 km gravity line, new pumping station, surge and regime-change tanks; replaces 1991 line without increasing the 7.5 m3/s concession.
+	26 km de línea de impulsión + 16 km por gravedad, nueva estación de bombeo y tanques de oscilación y cambio de régimen; sustituye la línea de 1991 sin aumentar la concesión de 7.5 m³/s.
+operating
+	en operación
+planned (PIA 2026)
+	planeado (PIA 2026)
+operating (tests from 5 Feb 2024; inaugurated 24 Feb 2024)
+	en operación (pruebas desde el 5 feb 2024; inaugurado el 24 feb 2024)
+operating since 2024
+	en operación desde 2024
+planned (PIA 2026; CBA year 0 = 2026)
+	planeado (PIA 2026; año 0 del análisis costo-beneficio = 2026)
+Zona Sujeta a Conservacion Ecologica 'Barranca de Oblatos-Huentitan' (Guadalajara)
+	Zona Sujeta a Conservación Ecológica "Barranca de Oblatos-Huentitán" (Guadalajara)
+Area Estatal de Proteccion Hidrologica
+	Área Estatal de Protección Hidrológica
+Design 7.5 m3/s; concession 240 hm3/yr = 7.61 m3/s; pumping station (6×1.5 m3/s KSB pumps, 138 m head) cannot deliver design flow; actual Chapala extraction 6.65 m3/s in 2025 (incl. Sistema Antiguo).
+	Diseño de 7.5 m³/s; concesión de 240 hm³/año = 7.61 m³/s; la estación de bombeo (6 bombas KSB de 1.5 m³/s, 138 m de carga) no puede entregar el caudal de diseño; la extracción real de Chapala fue de 6.65 m³/s en 2025 (incluye el Sistema Antiguo).
+Open-channel system; share ~20% of AMG supply (PIA an-0011). Chainage 0+000 Ocotlán → 39+000 Presa Corona → 67+332 PB1 → 93+000 PB2 → 97+568 PP1 Miravalle.
+	Sistema de canal abierto; aporta ~20% del abastecimiento del AMG (PIA an-0011). Cadenamiento 0+000 Ocotlán → 39+000 Presa Corona → 67+332 PB1 → 93+000 PB2 → 97+568 PP1 Miravalle.
+Presa Calderón planned for 2 m3/s in bloc (PIA an-0029); CBA an-0007b gives nominal design 1.5 m3/s and historic mean ~0.94–1.01 m3/s; 1.90 m3/s delivered in 2025.
+	Presa Calderón planeada para 2 m³/s en bloque (PIA an-0029); el análisis costo-beneficio an-0007b da un diseño nominal de 1.5 m³/s y una media histórica de ~0.94–1.01 m³/s; en 2025 se entregaron 1.90 m³/s.
+Design 3 m3/s (initially 1 m3/s); pumping plant at Presa El Salto; 54-inch pipe.
+	Diseño de 3 m³/s (1 m³/s al inicio); planta de bombeo en la Presa El Salto; tubería de 54 pulgadas.
+Zapotillo–El Salto leg nominally 2 m3/s (Conagua via Crónica 2026); whole Zapotillo–El Salto–La Red–Calderón system: 66 km of aqueducts, 2 pumping plants, +3 m3/s to AMG from 2024, total availability 5 m3/s with Calderón (PIA an-0029). Conagua 2021: 80 m curtain, 3.5 m3/s for AMG.
+	Tramo Zapotillo–El Salto, 2 m³/s nominales (Conagua vía Crónica, 2026); sistema completo Zapotillo–El Salto–La Red–Calderón: 66 km de acueductos, 2 plantas de bombeo, +3 m³/s para el AMG desde 2024, disponibilidad total de 5 m³/s con Calderón (PIA an-0029). Conagua 2021: cortina de 80 m, 3.5 m³/s para el AMG.
+Schematic only: straight segments between known endpoints (OSM-mapped pumping station, Cerro del Cuatro summit from OSM/Nominatim, PP1). The real alignment (incl. the km-26 regime-change tank) is not published as coordinates.
+	Solo esquemático: segmentos rectos entre extremos conocidos (estación de bombeo mapeada en OSM, cima del Cerro del Cuatro según OSM/Nominatim, PP1). El trazo real (incluido el tanque de cambio de régimen del km 26) no está publicado en coordenadas.
+Ocotlán and Poncitlán are town centroids (Nominatim) standing in for the Ocotlán pumping plant and Presa Corona (river segment drawn straight). The middle section is real OSM canal geometry chained from ways w1436987141, w1436987142, w255993116, w1438774776, w1438774775, w185120559, w185120569, w185120560, w173392591, w1531159458, w1531159457, w1531159456, w1531159462, w1531159461, w1414713595, w1414713594, w173392590, w170809683, w891780832, w891825383, w891825384, w891780831, w891780834, w905665286, w905665287, w170809682, w167412659 (Canal de Atequiza → La Calera area → "Canal Las Pintas"), simplified (Douglas–Peucker ~40 m), with 2 short unmapped gaps (<1.2 km) bridged by straight lines; drawn length ≈89 km vs official 97.6 km; identification of these canals as the Sistema Antiguo is inferred from route and names. Final hop to PP1 is straight.
+	Ocotlán y Poncitlán son los centros de las localidades (Nominatim) y representan la planta de bombeo de Ocotlán y la Presa Corona (el tramo de río se dibuja recto). La parte central es la geometría real de los canales en OSM (Canal de Atequiza → zona de La Calera → "Canal Las Pintas"), simplificada (~40 m), con 2 huecos cortos sin mapear (<1.2 km) unidos con líneas rectas; longitud dibujada ≈89 km frente a los 97.6 km oficiales. Que estos canales sean el Sistema Antiguo se infiere de la ruta y los nombres. El último tramo hasta la PP1 es recto.
+Straight line between dam wall (OSM) and PP3 (OSM); real alignment not published.
+	Línea recta entre la cortina de la presa (OSM) y la PP3 (OSM); el trazo real no está publicado.
+Same schematic as existing line.
+	Mismo esquema que la línea existente.
+El Salto end uses Valle de Guadalupe town centroid (dam not identifiable in OSM); La Red and Calderón ends are OSM dam walls. La Red→Calderón leg is the Río Calderón (~12 km), not pipe.
+	El extremo de El Salto usa el centro de Valle de Guadalupe (la presa no se identifica en OSM); los extremos de La Red y Calderón son las cortinas en OSM. El tramo La Red→Calderón es el Río Calderón (~12 km), no tubería.
+Straight schematic; Zapotillo end is an unnamed OSM dam way adjacent to Ejido El Zapotillo (identification inferred).
+	Esquema recto; el extremo de El Zapotillo es una presa sin nombre en OSM junto al Ejido El Zapotillo (identificación inferida).
+Schematic, same endpoints as existing aqueduct.
+	Esquemático, con los mismos extremos que el acueducto existente.
+Part of the Guadalajara Metropolitan Area (AMG).
+	Forma parte del Área Metropolitana de Guadalajara (AMG).
+River · Mexico
+	Río · México
+Huntsman International de México (formerly CIBA Especialidades Químicas), Atotonilquillo plant
+	Huntsman International de México (antes CIBA Especialidades Químicas), planta Atotonilquillo
+Grupo Celanese, Poncitlán (Ocotlán–Poncitlán) plant
+	Grupo Celanese, planta Poncitlán (Ocotlán–Poncitlán)
+Nestlé México, Ocotlán factory
+	Nestlé México, fábrica de Ocotlán
+Nestlé México, second Ocotlán establishment (RETC NME1406300025)
+	Nestlé México, segundo establecimiento en Ocotlán (RETC NME1406300025)
+Cervecería Cuauhtémoc Moctezuma, Guadalajara plant
+	Cervecería Cuauhtémoc Moctezuma, planta Guadalajara
+IBM de México (El Salto campus)
+	IBM de México (campus El Salto)
+Servicios Estrella Azul de Occidente (dairy), Tlaquepaque
+	Servicios Estrella Azul de Occidente (lácteos), Tlaquepaque
+QuimiKao (chemicals), El Salto
+	QuimiKao (químicos), El Salto
+Mexichem Derivados (formerly Pennwalt), El Salto
+	Mexichem Derivados (antes Pennwalt), El Salto
+Mexichem Soluciones Integrales (PVC/plastics), Poncitlán
+	Mexichem Soluciones Integrales (PVC/plásticos), Poncitlán
+Aceites, Grasas y Derivados (AGYDSA), Ixtlahuacán plant
+	Aceites, Grasas y Derivados (AGYDSA), planta Ixtlahuacán
+Zoltek de México (Toray group, carbon fiber)
+	Zoltek de México (grupo Toray, fibra de carbono)
+Empaques Modernos de Guadalajara (paper/packaging), El Salto
+	Empaques Modernos de Guadalajara (papel/empaques), El Salto
+ZF Suspension Technology (formerly ZF Sachs), El Salto
+	ZF Suspension Technology (antes ZF Sachs), El Salto
+Honda de México, El Salto plant
+	Honda de México, planta El Salto
+Sanmina-SCI Systems de México (electronics)
+	Sanmina-SCI Systems de México (electrónica)
+Gatorade / Bebidas Purificadas plant, Ixtlahuacán
+	Planta Gatorade / Bebidas Purificadas, Ixtlahuacán
+Ciclo Combinado Tierra Mojada (gas power plant)
+	Ciclo Combinado Tierra Mojada (central eléctrica de gas)
+Kodak de México, Zapopan (historic)
+	Kodak de México, Zapopan (histórica)
+Canamex Químicos, Corredor Industrial El Salto (Tlaquepaque side)
+	Canamex Químicos, Corredor Industrial El Salto (lado de Tlaquepaque)
+Oxiteno México (surfactants), Tlaquepaque
+	Oxiteno México (tensoactivos), Tlaquepaque
+Infineum México (lubricant additives), El Salto
+	Infineum México (aditivos para lubricantes), El Salto
+Laboratorios PiSA, Tlajomulco plant
+	Laboratorios PiSA, planta Tlajomulco
+Named by Greenpeace/UNAM 2012 among the 10 facilities with the highest RETC-reported heavy-metal and cyanide discharges in the upper Santiago (as CIBA Especialidades Químicas, "hoy Huntsman"). IMTA 2011 study for CEA Jalisco sampled its effluent ("Emisor PTAR de CIBA", discharge DR-134). Reports releases to water every year 2007-2022 in RETC.
+	Señalada por Greenpeace/UNAM 2012 entre las 10 instalaciones con mayores descargas de metales pesados y cianuro reportadas al RETC en el alto Santiago (como CIBA Especialidades Químicas, "hoy Huntsman"). El estudio de IMTA 2011 para la CEA Jalisco muestreó su efluente ("Emisor PTAR de CIBA", descarga DR-134). Reporta descargas al agua en el RETC todos los años de 2007 a 2022.
+Named by Greenpeace/UNAM 2012 among the top-10 RETC heavy-metal/cyanide dischargers. IMTA 2011 sampled its wastewater-plant outfall ("Emisor PTAR Celanese Mexicana", DI-103; ~86.8 L/s in IMTA cost table).
+	Señalada por Greenpeace/UNAM 2012 entre las 10 que más metales pesados y cianuro descargan según el RETC. IMTA 2011 muestreó la salida de su planta de tratamiento ("Emisor PTAR Celanese Mexicana", DI-103; ~86.8 L/s en la tabla de costos de IMTA).
+Named by Greenpeace/UNAM 2012 among top-10 RETC heavy-metal/cyanide dischargers. IMTA 2011 sampled "Emisor PTAR de Nestlé" (DR-103). CNDH Rec. 134/2022 notes RENAMECA sites upstream/downstream of Nestlé (SM3/SM4) as "contaminated" for DBO5/SST and high Vibrio fischeri toxicity at SM3. RETC 2022 reports 4,305 kg nickel to water (single-year figure; verify).
+	Señalada por Greenpeace/UNAM 2012 entre las 10 que más metales pesados y cianuro descargan según el RETC. IMTA 2011 muestreó el "Emisor PTAR de Nestlé" (DR-103). La Rec. 134/2022 de la CNDH señala que los sitios RENAMECA aguas arriba y abajo de Nestlé (SM3/SM4) están "contaminados" en DBO5/SST, con alta toxicidad de Vibrio fischeri en SM3. El RETC 2022 reporta 4,305 kg de níquel al agua (cifra de un solo año; por verificar).
+RETC 2021-2022 reports releases to water including ~13,962 kg inorganic cyanide (2021) – a very large single-year value that may be a reporting error; verify before publishing.
+	El RETC 2021-2022 reporta descargas al agua que incluyen ~13,962 kg de cianuro inorgánico (2021), un valor muy alto para un solo año que podría ser un error de reporte; por verificar.
+Named by Greenpeace/UNAM 2012 among the 10 facilities with highest RETC metal/cyanide reports in the study zone. In RETC it reports transfers to sewer (alcantarillado), not direct releases to water, 2004-2022.
+	Señalada por Greenpeace/UNAM 2012 entre las 10 instalaciones con mayores reportes de metales y cianuro al RETC en la zona de estudio. En el RETC reporta envíos al alcantarillado, no descargas directas al agua, de 2004 a 2022.
+Named by Greenpeace/UNAM 2012 top-10 RETC metal/cyanide list. RETC shows transfers to sewer (2006, 2010-2013).
+	En la lista de Greenpeace/UNAM 2012 de las 10 con más metales y cianuro según el RETC. El RETC muestra envíos al alcantarillado (2006, 2010-2013).
+Named by Greenpeace/UNAM 2012 top-10 RETC metal/cyanide list; RETC releases to water 2004-2016.
+	En la lista de Greenpeace/UNAM 2012 de las 10 con más metales y cianuro según el RETC; descargas al agua en 2004-2016.
+Named by Greenpeace/UNAM 2012 top-10 RETC list (as Casa Cuervo). IMTA 2011 sampled "Tequilera Cuervo Camichines" (DI-19). RETC releases to water 2005-2021.
+	En la lista de Greenpeace/UNAM 2012 de las 10 principales según el RETC (como Casa Cuervo). IMTA 2011 muestreó "Tequilera Cuervo Camichines" (DI-19). Descargas al agua en el RETC: 2005-2021.
+Named by Greenpeace/UNAM 2012 top-10 RETC metal/cyanide list. RETC releases to water reported 2006, 2008, 2009 (small amounts).
+	En la lista de Greenpeace/UNAM 2012 de las 10 con más metales y cianuro según el RETC. Descargas al agua reportadas en 2006, 2008 y 2009 (cantidades pequeñas).
+Named by Greenpeace/UNAM 2012 top-10 RETC metal/cyanide list; RETC releases to water 2006, 2012, 2013.
+	En la lista de Greenpeace/UNAM 2012 de las 10 con más metales y cianuro según el RETC; descargas al agua en 2006, 2012 y 2013.
+IMTA 2011 sampled "Industria Quimikao" effluent (DI-27) and a creek point upstream of the "puente caído Quimikao". RETC: releases to water 2005-2013 (Ni, CN, Cr, Pb); a successor registration (Quimi Kao / R. M. Luna García) reports transfers to sewer 2014-2022.
+	IMTA 2011 muestreó el efluente de "Industria Quimikao" (DI-27) y un punto del arroyo aguas arriba del "puente caído Quimikao". RETC: descargas al agua en 2005-2013 (Ni, CN, Cr, Pb); un registro sucesor (Quimi Kao / R. M. Luna García) reporta envíos al alcantarillado en 2014-2022.
+RETC releases to water 2008-2016. The CONAGUA monitoring site named after the plant road was red (semáforo) in 2025 with Vibrio toxicity among failing parameters.
+	Descargas al agua en el RETC: 2008-2016. El sitio de monitoreo de CONAGUA que lleva el nombre del camino a la planta estuvo en rojo en el semáforo de 2025, con toxicidad de Vibrio entre los parámetros incumplidos.
+RETC reports mercury compounds to water (≈19 kg in 2018; ≈282 kg cumulative 2012-2018) and cadmium (≈283 kg cumulative).
+	El RETC reporta compuestos de mercurio al agua (≈19 kg en 2018; ≈282 kg acumulados 2012-2018) y cadmio (≈283 kg acumulados).
+Listed among industrial discharges in the IMTA 2011 study tables ("Industria Plásticos Rex"); RETC 2008 water release entry (negligible amounts).
+	Aparece entre las descargas industriales en las tablas del estudio de IMTA 2011 ("Industria Plásticos Rex"); un registro de descarga al agua en el RETC 2008 (cantidades insignificantes).
+IMTA 2011 sampled "Descarga de industria aceitera AGyDSA" (DI-06). Not reporting releases to water in RETC.
+	IMTA 2011 muestreó la "Descarga de industria aceitera AGyDSA" (DI-06). No reporta descargas al agua en el RETC.
+Among the largest non-PTAR RETC reporters of releases to water in the area 2010-2018 (cumulative ≈4.7 t nickel, ≈4.7 t chromium, ≈0.8 t cyanide).
+	Entre las instalaciones (sin contar las PTAR) que más descargas al agua reportaron al RETC en la zona en 2010-2018 (acumulado ≈4.7 t de níquel, ≈4.7 t de cromo, ≈0.8 t de cianuro).
+RETC releases to water every year 2008-2022 (As, Cd, Cr, Hg, Ni, Pb, CN).
+	Descargas al agua en el RETC todos los años de 2008 a 2022 (As, Cd, Cr, Hg, Ni, Pb, CN).
+RETC releases to water (Ni, Cr, Pb) in 11 years 2004-2022.
+	Descargas al agua en el RETC (Ni, Cr, Pb) en 11 años entre 2004 y 2022.
+RETC: a Tlajomulco registration reported a large one-year release to water in 2013 (≈23.9 t Cr, ≈9.6 t Ni, ≈9.6 t Pb) — anomalously high, likely a reporting/units error; the El Salto plant reports small releases 2013-2021.
+	RETC: un registro en Tlajomulco reportó una gran descarga al agua en un solo año, 2013 (≈23.9 t Cr, ≈9.6 t Ni, ≈9.6 t Pb). Es anormalmente alta, probablemente un error de reporte o de unidades; la planta de El Salto reporta descargas pequeñas en 2013-2021.
+RETC 2008: 1,800 kg chromium and 1,800 kg nickel to water (single year).
+	RETC 2008: 1,800 kg de cromo y 1,800 kg de níquel al agua (un solo año).
+RETC releases to water 2005-2012 including ≈627 kg trichloroethylene (cumulative) plus pyridine and other solvents.
+	Descargas al agua en el RETC: 2005-2012, incluidos ≈627 kg de tricloroetileno (acumulado), además de piridina y otros solventes.
+Río Santiago (upper reach, near Presa Corona)
+	Río Santiago (tramo alto, cerca de la Presa Corona)
+Río Santiago near its source at Ocotlán/Poncitlán
+	Río Santiago cerca de su nacimiento, en Ocotlán/Poncitlán
+Río Santiago at Ocotlán (CONAGUA stations "antes de Nestlé" / "después de Nestlé")
+	Río Santiago en Ocotlán (estaciones CONAGUA "antes de Nestlé" / "después de Nestlé")
+Unspecified (Ocotlán; Santiago/Zula area)
+	Sin especificar (Ocotlán; zona Santiago/Zula)
+Municipal sewer (SIAPA) → AMG collectors → Río Santiago via PTARs/untreated outfalls
+	Alcantarillado municipal (SIAPA) → colectores del AMG → Río Santiago, por las PTAR o descargas sin tratar
+Municipal sewer → Río Santiago
+	Alcantarillado municipal → Río Santiago
+El Salto industrial corridor → Arroyo El Ahogado / Río Santiago
+	Corredor industrial de El Salto → Arroyo El Ahogado / Río Santiago
+Río Santiago (Zapotlanejo margin, downstream of Puente Grande)
+	Río Santiago (margen de Zapotlanejo, aguas abajo de Puente Grande)
+El Salto corridor → Río Santiago
+	Corredor de El Salto → Río Santiago
+El Salto corridor (Carretera a El Salto) → El Ahogado basin
+	Corredor de El Salto (Carretera a El Salto) → cuenca El Ahogado
+Arroyo El Ahogado (IMTA site "Arroyo aguas arriba de puente caído Quimikao")
+	Arroyo El Ahogado (sitio IMTA "Arroyo aguas arriba de puente caído Quimikao")
+Arroyo El Ahogado (CONAGUA site OCLSP3700M1 "Arroyo El Ahogado puente camino a Penwalt")
+	Arroyo El Ahogado (sitio CONAGUA OCLSP3700M1 "Arroyo El Ahogado puente camino a Penwalt")
+Río Santiago (Poncitlán reach)
+	Río Santiago (tramo Poncitlán)
+Río Santiago (El Salto corridor south reach)
+	Río Santiago (tramo sur del corredor de El Salto)
+El Salto corridor → El Ahogado / Santiago
+	Corredor de El Salto → El Ahogado / Santiago
+El Salto corridor
+	Corredor de El Salto
+Río Santiago (Atequiza reach)
+	Río Santiago (tramo Atequiza)
+Río Santiago corridor
+	Corredor del Río Santiago
+Río Santiago basin (Zapotlanejo)
+	Cuenca del Río Santiago (Zapotlanejo)
+Upper Zula/Santiago basin (tequila district) – receiving water not stated in RETC
+	Cuenca alta Zula/Santiago (zona tequilera); el RETC no indica el cuerpo receptor
+Unspecified
+	Sin especificar
+Unspecified (west Tlajomulco; drainage basin not verified)
+	Sin especificar (poniente de Tlajomulco; cuenca de drenaje no verificada)
+RETC — RETC 2022 filing, NRA HIMMB1403011. 2007-2013 RETC filings (and the 2006 CIBA filing) give longitude -103.19083; 2014-2022 filings give -103.10417. The later value is used.
+	RETC — registro RETC 2022, NRA HIMMB1403011. Los registros 2007-2013 (y el de CIBA de 2006) dan la longitud -103.19083; los de 2014-2022 dan -103.10417. Se usa el valor más reciente.
+RETC — RETC 2014 filing, NRA IMC8S1407011. 2006-2009 RETC coordinates were rounded (20.58333, -103.33333); the 2014 filing (20.56639, -103.29389) is used.
+	RETC — registro RETC 2014, NRA IMC8S1407011. Las coordenadas de 2006-2009 estaban redondeadas (20.58333, -103.33333); se usa el registro de 2014 (20.56639, -103.29389).
+RETC — RETC 2013 filing, NRA AGD1404400004. RETC coordinates are inconsistent: 2013 filing gives 20.47389,-103.21833 (used here, inside "Zona Industrial El Salto"); 2014-2017 filings give 20.35944,-103.19333. Treat as approximate.
+	RETC — registro RETC 2013, NRA AGD1404400004. Las coordenadas del RETC no coinciden: el registro de 2013 da 20.47389,-103.21833 (usado aquí, dentro de la "Zona Industrial El Salto"); los de 2014-2017 dan 20.35944,-103.19333. Tómese como aproximado.
+OpenStreetMap polygon centroid (operator RETC coords 20.77056,-103.33694)
+	Centro del polígono en OpenStreetMap (coordenadas RETC del operador: 20.77056,-103.33694)
+OpenStreetMap polygon centroid (operator RETC coords 20.50778,-103.25639)
+	Centro del polígono en OpenStreetMap (coordenadas RETC del operador: 20.50778,-103.25639)
+OpenStreetMap polygon centroid
+	Centro del polígono en OpenStreetMap
+municipal seat (INEGI 20°31'10"N 103°10'54"W) – NOT the discharge points
+	cabecera municipal (INEGI 20°31'10"N 103°10'54"O); NO son los puntos de descarga
+CONAGUA RENAMECA site OCLSP3681M1 (Presa Las Pintas cortina)
+	Sitio RENAMECA de CONAGUA OCLSP3681M1 (Presa Las Pintas cortina)
+Wikipedia article coordinates (approximate)
+	Coordenadas del artículo de Wikipedia (aproximadas)
+CONAGUA station OCLSP3716M1 "Arroyo El Ahogado antes del Río Santiago" (approximate confluence)
+	Estación CONAGUA OCLSP3716M1 "Arroyo El Ahogado antes del Río Santiago" (confluencia aproximada)
+approximate – PTAR El Ahogado OSM centroid; the dam is adjacent (CONAGUA lists a "Presa El Ahogado cortina" site at 20.56965,-103.25246 that could not be verified)
+	aproximada: centro de la PTAR El Ahogado en OSM; la presa está al lado (CONAGUA registra un sitio "Presa El Ahogado cortina" en 20.56965,-103.25246 que no se pudo verificar)
+OpenStreetMap place node (Antiguo Pueblo de Arcediano)
+	Punto de localidad en OpenStreetMap (Antiguo Pueblo de Arcediano)
+CEA/FONNOR 2022 station E16 (verify)
+	Estación E16 de CEA/FONNOR 2022 (por verificar)
+OpenStreetMap village node
+	Punto de poblado en OpenStreetMap
+OpenStreetMap town node
+	Punto de ciudad en OpenStreetMap
+OpenStreetMap landfill polygon centroid
+	Centro del polígono del vertedero en OpenStreetMap
+OSM way 160694053 (man_made=water_works, operator SIAPA) in colonia Miravalle; identified as PP1 by position — OSM name is only "SIAPA".
+	Vía 160694053 de OSM (man_made=water_works, operador SIAPA) en la colonia Miravalle; identificada como PP1 por su posición, pues en OSM solo se llama "SIAPA".
+OSM way 447249759 named "Planta Potabilizadora No. 2" (mis-tagged as wastewater_plant in OSM).
+	Vía 447249759 de OSM, llamada "Planta Potabilizadora No. 2" (etiquetada por error como wastewater_plant en OSM).
+Plant footprint not mapped in OSM; point is the "Toluquilla" locality/bus stop on Periférico Sur (Nominatim). Treat as area-level only.
+	La planta no está dibujada en OSM; el punto es la localidad/parada de autobús "Toluquilla" en Periférico Sur (Nominatim). Solo indica la zona.
+Ocotlán town centroid (Nominatim); exact plant location not found.
+	Centro de Ocotlán (Nominatim); no se encontró la ubicación exacta de la planta.
+Poncitlán town centroid (Nominatim); Presa Corona is downstream on the Río Santiago (chainage km 39 of Sistema Antiguo).
+	Centro de Poncitlán (Nominatim); la Presa Corona está aguas abajo en el Río Santiago (km 39 del Sistema Antiguo).
+Town centroid of Valle de Guadalupe (Nominatim); the dam (on the El Salto/Valle de Guadalupe river, ~14 km above its confluence with the Río Verde) is not identifiable in OSM.
+	Centro de Valle de Guadalupe (Nominatim); la presa (en el río El Salto/Valle de Guadalupe, ~14 km antes de su confluencia con el Río Verde) no se identifica en OSM.
+Unnamed OSM waterway=dam ~1.3 km from Ejido El Zapotillo, Cañadas de Obregón; identification inferred.
+	Presa sin nombre en OSM (waterway=dam) a ~1.3 km del Ejido El Zapotillo, Cañadas de Obregón; identificación inferida.
+Tesistán town centroid (Nominatim).
+	Centro de Tesistán (Nominatim).
+Toluquilla locality point (Nominatim).
+	Punto de la localidad Toluquilla (Nominatim).
+Centre of published bounding box 20°35′–20°56′N, 103°10′–103°35′W; area ~736 km².
+	Centro del recuadro publicado 20°35′–20°56′N, 103°10′–103°35′O; superficie ~736 km².
+Centre of published bounding box 20°28′–20°42′N, 103°07′–103°34′W; area ~632 km².
+	Centro del recuadro publicado 20°28′–20°42′N, 103°07′–103°34′O; superficie ~632 km².
+CEA Jalisco / FONNOR / SEMADET diagnostic (2021-2022 campaigns)
+	Diagnóstico CEA Jalisco / FONNOR / SEMADET (campañas 2021-2022)
+2012–2025 aggregate
+	acumulado 2012–2025
+Cadmium above LFD aquatic-life limit (0.004 mg/L).
+	Cadmio por encima del límite de la LFD para vida acuática (0.004 mg/L).
+Highest priority stream in the basin; Daphnia 48h toxicity positive.
+	Corriente de mayor prioridad en la cuenca; toxicidad positiva con Daphnia a 48 h.
+Priority points = sum of exceedances of aquatic-life thresholds across physicochemical, microbiological, toxicity, heavy-metal and synthetic-organic groups (report Tabla 16.2). All stations exceeded microbiological thresholds (8 pts each).
+	Puntos de prioridad = suma de excedencias de los límites para vida acuática en los grupos fisicoquímico, microbiológico, de toxicidad, metales pesados y orgánicos sintéticos (Tabla 16.2 del informe). Todas las estaciones rebasaron los límites microbiológicos (8 puntos cada una).
+Cadmium 0.027 mg/L (LFD aquatic-life limit 0.004 mg/L); report infers PTAR Agua Prieta discharges as nearest source.
+	Cadmio 0.027 mg/L (límite de la LFD para vida acuática: 0.004 mg/L); el informe infiere que las descargas de la PTAR Agua Prieta son la fuente más cercana.
+Daphnia 48h toxicity positive.
+	Toxicidad positiva con Daphnia a 48 h.
+Coordinates parsed from report Tabla 3.2; the PDF table layout is misaligned, rows were matched by station name and cross-checked against place names. Verify before precise use.
+	Coordenadas tomadas de la Tabla 3.2 del informe; la tabla del PDF está desalineada, así que las filas se emparejaron por nombre de estación y se cotejaron con los nombres de lugar. Verificar antes de un uso preciso.
+PTAR El Ahogado (Tlajomulco de Zúñiga, next to Presa El Ahogado)
+	PTAR El Ahogado (Tlajomulco de Zúñiga, junto a la Presa El Ahogado)
+El Salto municipality – 7 direct untreated discharges to the Río Santiago
+	Municipio de El Salto: 7 descargas directas sin tratar al Río Santiago
+Canal / Presa Las Pintas (south AMG sewage canal feeding El Ahogado)
+	Canal / Presa Las Pintas (canal de aguas negras del sur del AMG que alimenta El Ahogado)
+Wastewater treatment / discharge
+	Tratamiento / descarga de aguas residuales
+Designed for NOM-001-SEMARNAT-1996 (Type B receiving body); Jalisco planning sheet says it requires modernization (≈MXN 678 M) to comply with NOM-001-SEMARNAT-2021; potential annual discharge-fee liability ≈MXN 958.5 M if non-compliant. Self-reported RETC releases to water by the operator are the largest in the region (e.g., 2022: ≈17.1 t Ni, ≈11.6 t Cr, ≈12.1 t Pb, ≈1.3 t Cd, ≈130 kg Hg) — these are loads passing through the plant, likely estimated from flow × concentration. CEA/FONNOR 2022 diagnostic found cadmium 0.027 mg/L at station E16 (Río Santiago, Ixtlahuacán del Río) and inferred Agua Prieta discharges as the nearest source. Northwest AMG discharges (San Andrés, San Gaspar, Osorio) and the Río Blanco PTAR expansion were still pending federal funding as of 2024.
+	Diseñada para la NOM-001-SEMARNAT-1996 (cuerpo receptor tipo B); la ficha de planeación de Jalisco dice que requiere modernización (≈678 millones de pesos) para cumplir la NOM-001-SEMARNAT-2021; de no cumplir, podría deber ≈958.5 millones de pesos al año en derechos por descarga. Las descargas al agua que el operador reporta al RETC son las mayores de la región (p. ej., 2022: ≈17.1 t Ni, ≈11.6 t Cr, ≈12.1 t Pb, ≈1.3 t Cd, ≈130 kg Hg); son cargas que pasan por la planta, probablemente estimadas con caudal × concentración. El diagnóstico CEA/FONNOR 2022 halló cadmio de 0.027 mg/L en la estación E16 (Río Santiago, Ixtlahuacán del Río) e infirió que Agua Prieta es la fuente más cercana. En 2024 las descargas del noroeste del AMG (San Andrés, San Gaspar, Osorio) y la ampliación de la PTAR Río Blanco seguían a la espera de fondos federales.
+Greenpeace (Jan 2016 sampling) found nonylphenols, octylphenol, phthalates (DBP, DiBP, DEP, DMP), bisphenol-A, triphenyl phosphate and PFOA in the treated effluent, concluding the domestic-sewage plant receives industrial wastewater. CNDH Rec. 134/2022: El Salto officials (Sept 2021) said the plant is over capacity and much wastewater bypasses it directly into Canal El Ahogado; CNDH staff observed strong odors at the outfall. Operator RETC releases to water 2022: ≈8.8 t Ni, ≈7.6 t Cr, ≈7.6 t Pb, ≈0.76 t Cd, ≈227 kg Hg.
+	Greenpeace (muestreo de enero de 2016) encontró nonilfenoles, octilfenol, ftalatos (DBP, DiBP, DEP, DMP), bisfenol A, fosfato de trifenilo y PFOA en el efluente tratado, y concluyó que esta planta de aguas domésticas recibe aguas residuales industriales. CNDH Rec. 134/2022: funcionarios de El Salto (sept. 2021) dijeron que la planta está rebasada y que gran parte del agua residual se desvía directamente al Canal El Ahogado; personal de la CNDH percibió olores fuertes en la descarga. Descargas al agua del operador en el RETC 2022: ≈8.8 t Ni, ≈7.6 t Cr, ≈7.6 t Pb, ≈0.76 t Cd, ≈227 kg Hg.
+Expansion of the Río Blanco PTAR was among works for which CONAGUA did not allocate budget under the 8 Oct 2020 collaboration agreement (RRS2050, 2024). Capacity not found in sources reviewed.
+	La ampliación de la PTAR Río Blanco está entre las obras a las que CONAGUA no asignó presupuesto en el convenio de colaboración del 8 de octubre de 2020 (RRS2050, 2024). No se encontró su capacidad en las fuentes revisadas.
+CNDH Rec. 134/2022: El Salto officials (1 Sept 2021) reported 7 wastewater discharges directly to the Río Santiago without treatment or CONAGUA permit.
+	CNDH Rec. 134/2022: funcionarios de El Salto (1 sept. 2021) reportaron 7 descargas de aguas residuales directas al Río Santiago, sin tratamiento ni permiso de CONAGUA.
+RENAMECA 2012-2025 aggregate: red semáforo (DQO, E. coli, fecal coliforms, low bottom DO). CEA/FONNOR 2022: water toxicity (Daphnia CE50 48h) positive at Arroyo Las Pintas station E19. Oct 2026: CEA reported 103 wastewater/industrial discharges found by CONAGUA inspectors; effluent reached the old Las Pintas system and, before gates closed, the Miravalle drinking-water plant intake.
+	RENAMECA, acumulado 2012-2025: semáforo rojo (DQO, E. coli, coliformes fecales, poco oxígeno disuelto en el fondo). CEA/FONNOR 2022: toxicidad del agua positiva (Daphnia CE50 48 h) en la estación E19, Arroyo Las Pintas. Octubre de 2026: la CEA reportó 103 descargas residuales e industriales halladas por inspectores de CONAGUA; el efluente llegó al antiguo sistema Las Pintas y, antes de cerrar compuertas, a la toma de la potabilizadora Miravalle.
+PTAR (macro-plant, AMG)
+	PTAR (macroplanta, AMG)
+PTAR (macro-plant, AMG south)
+	PTAR (macroplanta, sur del AMG)
+untreated municipal discharges (aggregate)
+	descargas municipales sin tratar (conjunto)
+sewage-laden canal and reservoir
+	canal y presa con aguas negras
+Concession: Atlatec / Renova Atlatec (RETC 2020-2022); formerly "Tratadora de Aguas de Zapopan" (RETC 2014-2019); CEA Jalisco
+	Concesión: Atlatec / Renova Atlatec (RETC 2020-2022); antes "Tratadora de Aguas de Zapopan" (RETC 2014-2019); CEA Jalisco
+Concession: Aguas Tratadas de Guadalajara (RETC 2014-2021) / Mitsui & Co. Infrastructure Solutions (RETC 2022); CEA Jalisco
+	Concesión: Aguas Tratadas de Guadalajara (RETC 2014-2021) / Mitsui & Co. Infrastructure Solutions (RETC 2022); CEA Jalisco
+SIAPA (recovered by the State by court order, Nov 2026; privately operated since 2012)
+	SIAPA (recuperada por el Estado por orden judicial, nov. 2026; operación privada desde 2012)
+H. Ayuntamiento de Tlajomulco de Zúñiga (municipal, not SIAPA)
+	H. Ayuntamiento de Tlajomulco de Zúñiga (municipal, no SIAPA)
+rainy season 6700 L/s · dry season 5000 L/s
+	temporada de lluvias 6700 L/s · temporada seca 5000 L/s
+Presa / Arroyo El Ahogado → Río Santiago above El Salto–Juanacatlán
+	Presa / Arroyo El Ahogado → Río Santiago, aguas arriba de El Salto–Juanacatlán
+Salto de Juanacatlán (El Salto–Juanacatlán falls and diversion dam)
+	Salto de Juanacatlán (cascada y presa derivadora El Salto–Juanacatlán)
+Confluence of Arroyo El Ahogado with the Río Santiago
+	Confluencia del Arroyo El Ahogado con el Río Santiago
+Río Santiago downstream of PTAR Agua Prieta (Paso de Guadalupe, Ixtlahuacán del Río)
+	Río Santiago aguas abajo de la PTAR Agua Prieta (Paso de Guadalupe, Ixtlahuacán del Río)
+Río Santiago downstream of PTAR Agua Prieta
+	Río Santiago aguas abajo de la PTAR Agua Prieta
+Ocotlán – Río Santiago source / Nestlé reach
+	Ocotlán: nacimiento del Río Santiago / tramo Nestlé
+Río Zula at El Duque (Ocotlán)
+	Río Zula en El Duque (Ocotlán)
+Río Zula at El Duque
+	Río Zula en El Duque
+Río Lerma mouth at Lake Chapala (La Barca–Jamay)
+	Desembocadura del Río Lerma en el Lago de Chapala (La Barca–Jamay)
+Río Lerma mouth at Lake Chapala
+	Desembocadura del Río Lerma en el Lago de Chapala
+San Pedro Itzicán (Poncitlán, Lake Chapala shore)
+	San Pedro Itzicán (Poncitlán, ribera de Chapala)
+Pollution hotspot
+	Punto crítico de contaminación
+Once called the "Niagara of Mexico"; today the 20 m drop releases hydrogen sulfide and toxic foam over El Salto and Juanacatlán.
+	Alguna vez llamado el "Niágara mexicano"; hoy la caída de 20 m libera ácido sulfhídrico y espuma tóxica sobre El Salto y Juanacatlán.
+Point identified by CEA (Dec 2020) as the largest pollutant input to the Santiago; RENAMECA 2025: red, with Vibrio toxicity.
+	Punto que la CEA identificó (dic. 2020) como el mayor aporte de contaminantes al Santiago; RENAMECA 2025: rojo, con toxicidad de Vibrio.
+Reservoir receiving sewage and industrial runoff of south Guadalajara and the El Salto industrial park; worst water quality in the 2012 Greenpeace/UNAM study; new housing (La Alameda) sits beside it.
+	Presa que recibe aguas negras y escurrimientos industriales del sur de Guadalajara y del parque industrial El Salto; la peor calidad del agua en el estudio de Greenpeace/UNAM 2012; junto a ella hay vivienda nueva (La Alameda).
+El Ahogado channel inside the El Salto industrial zone; RENAMECA 2025 red with DBO, DQO, Vibrio toxicity, E. coli failures.
+	Cauce de El Ahogado dentro de la zona industrial de El Salto; RENAMECA 2025: rojo por DBO, DQO, toxicidad de Vibrio y E. coli.
+Downstream of the falls; IMTA 2008 found significant acute toxicity attributed to heavy metals; UASLP 2009-2010 found high child exposure to metals here.
+	Aguas abajo de la cascada; IMTA 2008 halló toxicidad aguda significativa atribuida a metales pesados; la UASLP (2009-2010) halló aquí alta exposición infantil a metales.
+Site of the cancelled Arcediano dam meant to supply Guadalajara with Santiago water; the UASLP health study was linked to this project. RENAMECA Puente Arcediano: red.
+	Sitio de la cancelada presa de Arcediano, que abastecería a Guadalajara con agua del Santiago; el estudio de salud de la UASLP estaba ligado a este proyecto. RENAMECA Puente Arcediano: rojo.
+Cadmium 0.027 mg/L, ~7× the aquatic-life limit; second-highest priority point in the 2022 diagnostic.
+	Cadmio 0.027 mg/L, ~7 veces el límite para vida acuática; segundo punto de mayor prioridad en el diagnóstico de 2022.
+Where the Santiago leaves Lake Chapala and receives Ocotlán's industry and the Zula; red semáforo, high Vibrio toxicity reported 2012-2019.
+	Donde el Santiago sale del Lago de Chapala y recibe a la industria de Ocotlán y al Zula; semáforo rojo, alta toxicidad de Vibrio reportada en 2012-2019.
+Zula tributary carrying Altos/tequila-district wastewater; 2025 fecal coliforms ≈660,000 NMP/100 mL, moderate Vibrio toxicity.
+	El afluente Zula trae aguas residuales de Los Altos y la zona tequilera; 2025: coliformes fecales ≈660,000 NMP/100 mL, toxicidad moderada de Vibrio.
+The Lerma brings wastewater from Edomex, Querétaro, Guanajuato and Michoacán into Chapala, which feeds the Santiago; 2025 red (DQO, coliforms, SST).
+	El Lerma trae a Chapala aguas residuales del Estado de México, Querétaro, Guanajuato y Michoacán, y Chapala alimenta al Santiago; 2025: rojo (DQO, coliformes, SST).
+Community with high chronic kidney disease incidence; covered by IACHR MC-708-19.
+	Comunidad con alta incidencia de enfermedad renal crónica; amparada por la MC-708-19 de la CIDH.
+Lakeshore community covered by IACHR MC-708-19.
+	Comunidad ribereña amparada por la MC-708-19 de la CIDH.
+Landfill next to the Santiago; CNDH 12/2010 found leachate pits without liner flowing toward the river; its closure is part of the state strategy.
+	Vertedero junto al Santiago; la CNDH 12/2010 encontró fosas de lixiviados sin impermeabilizar que escurrían hacia el río; su cierre es parte de la estrategia estatal.
+Sewage-laden reservoir on the Las Pintas canal that drains to El Ahogado; red semáforo, toxicity positive.
+	Presa con aguas negras en el canal Las Pintas, que drena a El Ahogado; semáforo rojo, toxicidad positiva.
+Outlet from Lake Chapala
+	Salida del Lago de Chapala
+Ocotlan
+	Ocotlán
+Poncitlan
+	Poncitlán
+El Salto / Salto de Juanacatlan falls
+	El Salto / Salto de Juanacatlán
+Presa de Colimilla / Arroyo de Osorio confluence
+	Presa de Colimilla / confluencia del Arroyo de Osorio
+Rio Verde confluence / Arcediano
+	Confluencia del Río Verde / Arcediano
+Huentitan reach
+	Tramo Huentitán
+Juchipila confluence
+	Confluencia del Juchipila
+Presa Santa Rosa , Amatitan
+	Presa Santa Rosa, Amatitán
+Bolanos confluence
+	Confluencia del Bolaños
+Presa El Cajon
+	Presa El Cajón
+Huaynamota confluence
+	Confluencia del Huaynamota
+Mouth at the Pacific
+	Desembocadura en el Pacífico
+Río Santiago · course
+	Río Santiago · curso
+OSM channel head; Wikipedia ES river coordinate 20.3175,-102.7911. Wikipedia notes the lake has had little/no outflow for decades - flow at the head is largely the Zula plus regulated releases.
+	Inicio del cauce en OSM; coordenada del río en Wikipedia en español: 20.3175,-102.7911. Wikipedia señala que el lago casi no ha tenido salida de agua en décadas; al inicio, el caudal es sobre todo del Zula más extracciones reguladas.
+Central Hidroelectrica Puente Grande (OSM way 558640840); village at 20.5692,-103.1542
+	Central Hidroeléctrica Puente Grande (vía 558640840 de OSM); el poblado está en 20.5692,-103.1542
+Nearest channel point to El Salto town (falls lie between El Salto and Juanacatlan). Most polluted reach; El Ahogado joins ~3 km upstream at La Azucena.
+	Punto del cauce más cercano a El Salto (la cascada está entre El Salto y Juanacatlán). Es el tramo más contaminado; El Ahogado se une ~3 km aguas arriba, en La Azucena.
+Built 1964 per es.wikipedia; CFE station 'Presa Santa Rosa' at 20.941944,-103.705556 (FNE technical study).
+	Construida en 1964 según es.wikipedia; estación "Presa Santa Rosa" de la CFE en 20.941944,-103.705556 (estudio técnico FNE).
+Just upstream of La Yesca dam
+	Justo aguas arriba de la presa La Yesca
+About 16 km NW of San Blas per en.wikipedia (es.wikipedia: 21 km). OSM channel end 21.6365,-105.4456.
+	A unos 16 km al noroeste de San Blas según en.wikipedia (es.wikipedia: 21 km). El cauce en OSM termina en 21.6365,-105.4456.
+Parque Mirador Independencia (Huentitan)
+	Parque Mirador Independencia (Huentitán)
+Puerta de la Barranca de Huentitan (trail access)
+	Puerta de la Barranca de Huentitán (acceso al sendero)
+Cascada de Huentitan
+	Cascada de Huentitán
+Antiguo Pueblo de Arcediano (abandoned)
+	Antiguo Pueblo de Arcediano (abandonado)
+Rio Verde - Santiago confluence
+	Confluencia Río Verde - Santiago
+CFE climate station Puente Arcediano
+	Estación climatológica de la CFE Puente Arcediano
+with 'Cola de Caballo' waterfall at 20.7949,-103.3430
+	con la cascada "Cola de Caballo" en 20.7949,-103.3430
+Historic suspension bridge described in the ETJ chronology as the first suspension bridge in Latin America (the ETJ's year column is misaligned, so the construction year is not verified here); dismantled for the Arcediano dam project and, per the ETJ, officially relocated and reopened about 5 years later.
+	Puente colgante histórico que la cronología del ETJ describe como el primero de América Latina (la columna de años del ETJ está desalineada, por lo que no se verificó el año de construcción); desmontado por el proyecto de la presa de Arcediano y, según el ETJ, reubicado y reabierto oficialmente unos 5 años después.
+Last expansion 1974; serves >45% of AMG population (~2.1 million people) per PIA an-0021. CONAGUA Inventario 2021: capacidad instalada 9,000 l/s, caudal potabilizado 9,000 l/s. Plan Integral del Agua (2026): effective capacity being raised to 7.5 m3/s via reconversion; new 2,000 l/s treatment train due ~April 2027.
+	Última ampliación en 1974; atiende a >45% de la población del AMG (~2.1 millones de personas) según PIA an-0021. CONAGUA, Inventario 2021: capacidad instalada 9,000 l/s, caudal potabilizado 9,000 l/s. Plan Integral del Agua (2026): la capacidad efectiva se está elevando a 7.5 m³/s con su reconversión; nuevo tren de tratamiento de 2,000 l/s previsto para ~abril de 2027.
+CONAGUA Inventario 2021: 2,000 l/s instalada / 2,000 l/s potabilizado.
+	CONAGUA, Inventario 2021: 2,000 l/s instalados / 2,000 l/s potabilizados.
+Design 3.0 m3/s (CONAGUA 2021: 3,000 l/s); effective ~2.3 m3/s per PIA an-0024; planned +3 modules of 1.0 m3/s.
+	Diseño de 3.0 m³/s (CONAGUA 2021: 3,000 l/s); capacidad efectiva de ~2.3 m³/s según PIA an-0024; se planean 3 módulos más de 1.0 m³/s.
+CONAGUA Inventario 2021: 1,200 l/s; 2026 press: potential ~1,000 l/s, currently ~200–300 l/s; target 600 l/s after well rehab.
+	CONAGUA, Inventario 2021: 1,200 l/s; prensa 2026: potencial de ~1,000 l/s, actualmente ~200–300 l/s; meta de 600 l/s tras rehabilitar los pozos.
+Lago de Chapala — via Acueducto Chapala–Guadalajara (1991) and Sistema Antiguo (Río Santiago/Canal de Atequiza/Presa Las Pintas, 1956)
+	Lago de Chapala, por el Acueducto Chapala–Guadalajara (1991) y el Sistema Antiguo (Río Santiago/Canal de Atequiza/Presa Las Pintas, 1956)
+Lago de Chapala via Acueducto Chapala–Guadalajara
+	Lago de Chapala, por el Acueducto Chapala–Guadalajara
+Presa Calderón (Elías González Chávez) + El Salto/La Red/El Zapotillo (Río Verde) system via Acueducto Calderón–San Gaspar
+	Presa Calderón (Elías González Chávez) + sistema El Salto/La Red/El Zapotillo (Río Verde), por el Acueducto Calderón–San Gaspar
+Groundwater — Toluquilla well field (27 wells) / acuífero Toluquilla
+	Agua subterránea: campo de pozos Toluquilla (27 pozos) / acuífero Toluquilla
+Local wells
+	Pozos locales
+Planta de Tratamiento de agua (SIAPA) — as labelled in OSM
+	Planta de Tratamiento de agua (SIAPA), según OSM
+Planta de Tratamiento de Aguas Residuales (unnamed, OSM)
+	Planta de Tratamiento de Aguas Residuales (sin nombre, OSM)
+Wastewater plant (unnamed, OSM)
+	Planta de aguas residuales (sin nombre, OSM)
+Wastewater treatment plant
+	Planta de tratamiento de aguas residuales
+mapped in OSM. Discharges to Lago de Chapala basin
+	mapeada en OSM. Descarga en la cuenca del Lago de Chapala
+operating. Discharges to Lago de Chapala
+	en operación. Descarga en el Lago de Chapala
+mapped in OSM. Discharges to Lago de Chapala
+	mapeada en OSM. Descarga en el Lago de Chapala
+mapped in OSM (park reuse)
+	mapeada en OSM (reúso en el parque)
+mapped in OSM; adjacent to PP1 Miravalle — may be the potabilizadora sludge/wash-water unit, unverified
+	mapeada en OSM; junto a la PP1 Miravalle: podría ser la unidad de lodos y agua de lavado de la potabilizadora, sin verificar
+mapped in OSM
+	mapeada en OSM
+Estación/Planta de Bombeo Acueducto Chapala–Guadalajara (Lake Chapala intake)
+	Estación/Planta de Bombeo Acueducto Chapala–Guadalajara (toma del Lago de Chapala)
+Planta de Bombeo Ocotlán (Sistema Antiguo intake, Río Santiago outlet of the lake)
+	Planta de Bombeo Ocotlán (toma del Sistema Antiguo, salida del lago al Río Santiago)
+Presa Ing. Elías González Chávez (Calderón) — dam wall
+	Presa Ing. Elías González Chávez (Calderón), cortina
+Presa La Red — dam wall
+	Presa La Red, cortina
+Presa El Zapotillo (Río Verde) — dam wall
+	Presa El Zapotillo (Río Verde), cortina
+Tesistán well field (acuífero Atemajac)
+	Campo de pozos Tesistán (acuífero Atemajac)
+Toluquilla well field (acuífero Toluquilla)
+	Campo de pozos Toluquilla (acuífero Toluquilla)
+Acuífero Atemajac (extent)
+	Acuífero Atemajac (extensión)
+Acuífero Toluquilla (extent)
+	Acuífero Toluquilla (extensión)
+Water source · lake intake pumping station
+	Fuente de agua · estación de bombeo en el lago
+Water source · diversion dam
+	Fuente de agua · presa derivadora
+Water source · regulating reservoir
+	Fuente de agua · vaso regulador
+Water source · dam
+	Fuente de agua · presa
+Water source · well field
+	Fuente de agua · campo de pozos
+Water source · aquifer
+	Fuente de agua · acuífero
+6 vertical KSB pumps (5+1), 1.5 m3/s @ 138 m each, 3,500 HP motors; design 7.5 m3/s. Concession 240 hm3/yr.
+	6 bombas verticales KSB (5+1), 1.5 m³/s a 138 m cada una, motores de 3,500 HP; diseño de 7.5 m³/s. Concesión de 240 hm³/año.
+Part of Sistema Antiguo since 1954; source for PP5 Los Agaves (planned pumping 2,500 l/s).
+	Parte del Sistema Antiguo desde 1954; fuente de la PP5 Los Agaves (bombeo planeado de 2,500 l/s).
+Built 1989–1991; ~1,000 ha reservoir; 25-yr mean supply 1.01 m3/s; 1.90 m3/s in 2025 with Río Verde transfers.
+	Construida en 1989–1991; embalse de ~1,000 ha; aporte medio en 25 años de 1.01 m³/s; 1.90 m³/s en 2025 con trasvases del Río Verde.
+~12 km upstream of Calderón on Río Calderón; receives El Salto aqueduct.
+	~12 km aguas arriba de Calderón, en el Río Calderón; recibe el acueducto El Salto.
+Pumping plant (3,000 l/s) to Presa La Red since 2024.
+	Planta de bombeo (3,000 l/s) hacia la Presa La Red desde 2024.
+Curtain limited to 80 m (not 105 m) to spare Temacapulín, Acasico, Palmarejo; water now allocated to Guadalajara only.
+	Cortina limitada a 80 m (no 105 m) para no inundar Temacapulín, Acasico y Palmarejo; ahora el agua se asigna solo a Guadalajara.
+Most over-exploited aquifer; heavy metals/minerals; CBA recommends closing wells here first.
+	El acuífero más sobreexplotado; metales pesados y minerales; el análisis costo-beneficio recomienda cerrar primero los pozos de aquí.
+Chapala total (aqueduct + Sistema Antiguo) ≈ 60% of SIAPA supply (6.65 m3/s in 2025)
+	Total de Chapala (acueducto + Sistema Antiguo) ≈ 60% del abastecimiento del SIAPA (6.65 m³/s en 2025)
+Lago de Chapala (Ramsar site no. 1973)
+	Lago de Chapala (sitio Ramsar núm. 1973)
+Wetland (unnamed, OSM)
+	Humedal (sin nombre, OSM)
+Lake Chapala shore wetland (unnamed, OSM)
+	Humedal en la ribera de Chapala (sin nombre, OSM)
+Wetland · Ramsar site 1973
+	Humedal · sitio Ramsar 1973
+Wetland
+	Humedal
+Mexico's largest lake; supplies ~60% of SIAPA water. Ramsar site 1973 (number, not year) designated 2 Feb 2009, 114,659 ha (86% Jalisco, 14% Michoacán).
+	El lago más grande de México; aporta ~60% del agua del SIAPA. Sitio Ramsar 1973 (número, no año), designado el 2 de febrero de 2009; 114,659 ha (86% Jalisco, 14% Michoacán).
+Reservoir and wetland at the outlet of the El Ahogado basin (Tlajomulco/El Salto), next to PTAR El Ahogado; flood-control and polluted-runoff hotspot feeding the Río Santiago. CEA runs a dedicated El Ahogado programme.
+	Presa y humedal a la salida de la cuenca El Ahogado (Tlajomulco/El Salto), junto a la PTAR El Ahogado; punto crítico de control de inundaciones y escurrimientos contaminados que alimenta al Río Santiago. La CEA tiene un programa dedicado a El Ahogado.
+Wastewater pond adjoining PTAR Agua Prieta (north Zapopan).
+	Laguna de aguas residuales junto a la PTAR Agua Prieta (norte de Zapopan).
+Urban/peri-urban wetland in the AMG mapped in OSM.
+	Humedal urbano/periurbano en el AMG, mapeado en OSM.
+Littoral wetland (tular/marsh) on the Chapala shore, within/near the Ramsar site.
+	Humedal ribereño (tular/pantano) en la orilla de Chapala, dentro o cerca del sitio Ramsar.
+State protected area (Formación Natural de Interés Estatal)
+	Área protegida estatal (Formación Natural de Interés Estatal)
+Published Periodico Oficial del Estado de Jalisco, 2016-12-20. Average depth ~600 m (Wikipedia). ETJ: river bottom ~900 m asl, rim and peaks to 1,600-2,128 m asl; Huentitan trail ~2,500 m long with >500 m descent. ETJ (2015) compiles 368 wild vertebrate species: 208 birds (37% of Jalisco; 143 resident, 50 winter visitors), 52 mammals, 58 reptiles, 21 amphibians, 29 fish (native fish depleted near Guadalajara/Tonala/El Salto). Vegetation: tropical dry forest and thorn forest 900-1,600 m, oak/pine above 1,500-1,800 m, relict cloud-forest patches in upper creeks, gallery forest. The outline drawn here is the OpenStreetMap mapping (≈92 km²), only part of the ≈214 km² decree.
+	Publicada en el Periódico Oficial del Estado de Jalisco el 20 de diciembre de 2016. Profundidad media ~600 m (Wikipedia). ETJ: fondo del río a ~900 m s. n. m., borde y cumbres de 1,600 a 2,128 m; sendero de Huentitán de ~2,500 m de largo con más de 500 m de desnivel. El ETJ (2015) reúne 368 especies de vertebrados silvestres: 208 aves (37% de las de Jalisco; 143 residentes, 50 visitantes de invierno), 52 mamíferos, 58 reptiles, 21 anfibios y 29 peces (los nativos, mermados cerca de Guadalajara/Tonalá/El Salto). Vegetación: selva baja caducifolia y bosque espinoso entre 900 y 1,600 m, encino/pino por encima de 1,500-1,800 m, manchones relictos de bosque mesófilo en arroyos altos y bosque de galería. El contorno dibujado es el de OpenStreetMap (≈92 km²), solo una parte de los ≈214 km² decretados.
+Formacion Natural de Interes Estatal 'Barrancas de los Rios Santiago y Verde' · 21,383.08 ha · Periodico Oficial del Estado de Jalisco, 2016-12-20
+	Formación Natural de Interés Estatal "Barrancas de los Ríos Santiago y Verde" · 21,383.08 ha · Periódico Oficial del Estado de Jalisco, 20 de diciembre de 2016
+Area Municipal de Proteccion Hidrologica 'Barranca del Rio Santiago' (Zapopan) · 17,729.91 ha
+	Área Municipal de Protección Hidrológica "Barranca del Río Santiago" (Zapopan) · 17,729.91 ha
+River acts as a collector of urban, industrial and agricultural wastewater (ETJ). Historically ~80% of Guadalajara wastewater untreated; collectors discharged into the barranca from >500 m height. Urban streams Atemajac/San Juan de Dios, Rio Blanco and Arroyo de Osorio enter the canyon carrying wastewater (see urban_streams). Former Matatlan landfill (ETJ lists rehabilitation of 'vertedero de Matatlan'); waste/recycling sites in the buffer. Urbanization at the rim, pig farms, agricultural burning, grazing (ETJ management actions).
+	El río funciona como colector de aguas residuales urbanas, industriales y agrícolas (ETJ). Históricamente ~80% de las aguas residuales de Guadalajara no se trataba; los colectores descargaban a la barranca desde más de 500 m de altura. Los arroyos urbanos Atemajac/San Juan de Dios, Río Blanco y Arroyo de Osorio entran al cañón con aguas residuales. Antiguo vertedero de Matatlán (el ETJ incluye su rehabilitación); sitios de residuos y reciclaje en la zona de amortiguamiento. Urbanización en el borde, granjas porcinas, quemas agrícolas y pastoreo (acciones de manejo del ETJ).
+Presa de Arcediano: planned on the Santiago just below the Verde confluence to supply Guadalajara; announced officially in 2003; Arcediano village displaced and suspension bridge dismantled; roughly 700 million pesos spent; suspended/cancelled in late 2009 (cost, and contamination of the source water) - described as discarded by CONAGUA in 2009; state said it could be resumed later.
+	Presa de Arcediano: planeada en el Santiago justo aguas abajo de la confluencia con el Verde para abastecer a Guadalajara; anunciada oficialmente en 2003; se desplazó al pueblo de Arcediano y se desmontó el puente colgante; se gastaron unos 700 millones de pesos; suspendida/cancelada a fines de 2009 (por costo y por la contaminación del agua). CONAGUA la dio por descartada en 2009; el estado dijo que podría retomarse después.
+Lagoon · Tlajomulco
+	Laguna · Tlajomulco
+Shallow lagoon in the Cajititlán aquifer basin (−16.95 hm³/yr, DOF 2023); repeated mass fish die-offs linked to sewage and low oxygen.
+	Laguna somera en la cuenca del acuífero Cajititlán (−16.95 hm³/año, DOF 2023); repetidas mortandades masivas de peces ligadas a aguas negras y poco oxígeno.
+Aquifer · location approximate
+	Acuífero · ubicación aproximada
+Sin disponibilidad (deficit). Atemajac valley: Zapopan, north/west Guadalajara
+	Sin disponibilidad (déficit). Valle de Atemajac: Zapopan, norte y poniente de Guadalajara
+Sin disponibilidad (deficit) - largest deficit in the metro area; described as most overexploited aquifer serving Guadalajara. South of Guadalajara: Tlaquepaque, Tlajomulco, El Salto, Tonala
+	Sin disponibilidad (déficit), el mayor déficit del área metropolitana; descrito como el acuífero más sobreexplotado que abastece a Guadalajara. Sur de Guadalajara: Tlaquepaque, Tlajomulco, El Salto, Tonalá
+Sin disponibilidad (deficit). Laguna de Cajititlan area, Tlajomulco
+	Sin disponibilidad (déficit). Zona de la Laguna de Cajititlán, Tlajomulco
+Sin disponibilidad (deficit). Poncitlan, upper Santiago reach
+	Sin disponibilidad (déficit). Poncitlán, tramo alto del Santiago
+Sin disponibilidad (deficit). Ocotlan / lower Zula
+	Sin disponibilidad (déficit). Ocotlán / bajo Zula
+Con disponibilidad (small positive). North shore of Lake Chapala
+	Con disponibilidad (ligeramente positiva). Ribera norte del Lago de Chapala
+Sin disponibilidad (deficit). West of Zapopan (El Arenal / Amatitan corridor)
+	Sin disponibilidad (déficit). Poniente de Zapopan (corredor El Arenal / Amatitán)
+Tributary · joins at Arcediano
+	Afluente · se une en Arcediano
+Main river · 562 km (CONAGUA)
+	Río principal · 562 km (CONAGUA)
+Tributary
+	Afluente
+Urban stream / drain
+	Arroyo urbano / drenaje
+Urban drain · south metro
+	Drenaje urbano · sur de la metrópoli
+Main river · inflow to Chapala
+	Río principal · alimenta a Chapala
+Tributary · joins the Santiago at Ocotlán
+	Afluente · se une al Santiago en Ocotlán
+Largest tributary near Guadalajara; joins the Santiago at the bottom of the Barranca de Huentitán. El Zapotillo dam on this river now sends water to the metro area.
+	El mayor afluente cerca de Guadalajara; se une al Santiago en el fondo de la Barranca de Huentitán. La presa El Zapotillo, en este río, ya envía agua al área metropolitana.
+Leaves Lake Chapala at Ocotlán and runs north-west through the El Salto industrial corridor, past Guadalajara in the Barranca de Huentitán, through four hydro dams to the Pacific near San Blas, Nayarit. Its Jalisco reach is among the most polluted rivers in Mexico.
+	Sale del Lago de Chapala en Ocotlán y corre al noroeste por el corredor industrial de El Salto, junto a Guadalajara por la Barranca de Huentitán y a través de cuatro presas hidroeléctricas hasta el Pacífico, cerca de San Blas, Nayarit. Su tramo en Jalisco es de los más contaminados de México.
+Partly piped (culvert segments through Zapopan/Colomos); old Presa de Atemajac (Zoquipan) dam at 20.7126,-103.3707. Into the Rio Santiago in the Barranca de Huentitan. OSM line ends at 20.7434,-103.3273 (1.8 km short of the river); nearest channel point 20.7533,-103.3132.
+	Parcialmente entubado (tramos en Zapopan/Colomos); antigua Presa de Atemajac (Zoquipan) en 20.7126,-103.3707. Llega al Río Santiago en la Barranca de Huentitán. La línea de OSM termina en 20.7434,-103.3273 (a 1.8 km del río); el punto más cercano del cauce es 20.7533,-103.3132.
+Open canal that drains south Guadalajara/Tlaquepaque towards Arroyo El Ahogado and then the Santiago above the Juanacatlán falls.
+	Canal abierto que drena el sur de Guadalajara/Tlaquepaque hacia el Arroyo El Ahogado y luego al Santiago, aguas arriba del Salto de Juanacatlán.
+Drains the industrial Bajío (Estado de México, Querétaro, Guanajuato, Michoacán) and is Chapala’s main inflow. It brings municipal, industrial and agricultural waste into the lake that supplies most of Guadalajara’s water.
+	Drena el Bajío industrial (Estado de México, Querétaro, Guanajuato, Michoacán) y es la principal entrada de agua de Chapala. Lleva desechos municipales, industriales y agrícolas al lago que abastece la mayor parte del agua de Guadalajara.
+Piped (embovedado) from 1909; runs under Calzada Independencia; open channel in the median of Av. Normalistas; rises at Parque Agua Azul. North to the Periferico at the Guadalajara/Zapopan limit, then joins the Rio Atemajac (OSM shows it joining Atemajac at ~20.728,-103.331) before entering the barranca.
+	Embovedado desde 1909; corre bajo la Calzada Independencia, con un canal abierto en el camellón de Av. Normalistas; nace en el Parque Agua Azul. Sigue al norte hasta el Periférico, en el límite Guadalajara/Zapopan, y se une al Río Atemajac (en OSM, cerca de 20.728,-103.331) antes de entrar a la barranca.
+Basin 1215 Río Zula is in deficit (−17.448 hm³/yr, DOF 2020). Carries Ocotlán–Arandas agro-industrial waste into the first km of the Santiago.
+	La cuenca 1215 Río Zula está en déficit (−17.448 hm³/año, DOF 2020). Lleva desechos agroindustriales de Ocotlán–Arandas a los primeros kilómetros del Santiago.
+Imagery: Esri World Imagery. Municipal limits: INEGI Marco Geoestadístico 2022. States of Mexico and rivers of Mexico: Natural Earth 10m (public domain). Topography: AWS Terrain Tiles (SRTM, GMTED, INEGI and others). Watersheds: CONAGUA, DOF 21-Sep-2020 (via CONAFOR IDEFOR). Aquifers: DOF 9-Nov-2023. Rivers, wetlands, protected-area outline: © OpenStreetMap contributors (ODbL). Industry: SEMARNAT RETC 2004–2022, Greenpeace/UNAM 2012, IMTA 2011. Water quality: CONAGUA RENAMECA 2012–2025; CEA Jalisco/FONNOR 2022. Infrastructure: SIAPA, CEA Jalisco, CONAGUA, OpenStreetMap. Compiled 2026-11-23.
+	Imágenes: Esri World Imagery. Límites municipales: INEGI, Marco Geoestadístico 2022. Estados y ríos de México: Natural Earth 10m (dominio público). Topografía: AWS Terrain Tiles (SRTM, GMTED, INEGI y otros). Cuencas: CONAGUA, DOF 21-sep-2020 (vía CONAFOR IDEFOR). Acuíferos: DOF 9-nov-2023. Ríos, humedales y contorno del área protegida: © colaboradores de OpenStreetMap (ODbL). Industria: SEMARNAT RETC 2004–2022, Greenpeace/UNAM 2012, IMTA 2011. Calidad del agua: CONAGUA RENAMECA 2012–2025; CEA Jalisco/FONNOR 2022. Infraestructura: SIAPA, CEA Jalisco, CONAGUA, OpenStreetMap. Compilado el 23-nov-2026.
+late 1970s–1990s
+	fines de los 70 a los 90
+2009-2010 (revealed 2022)
+	2009-2010 (revelado en 2022)
+Accelerated industrialization of the El Salto industrial corridor (El Salto, Juanacatlán, Poncitlán, Ocotlán), later extending to Tlajomulco and Ixtlahuacán de los Membrillos with NAFTA-era investment: chemical, petrochemical, metal-mechanic, textile, automotive, electronics, pharmaceutical and food plants.
+	Industrialización acelerada del corredor industrial de El Salto (El Salto, Juanacatlán, Poncitlán, Ocotlán), que después se extendió a Tlajomulco e Ixtlahuacán de los Membrillos con la inversión de la época del TLCAN: plantas químicas, petroquímicas, metalmecánicas, textiles, automotrices, electrónicas, farmacéuticas y de alimentos.
+PROFEPA registered 159 industries discharging wastewater to the Río Santiago (Ocotlán area and two corridors); CONAGUA counted 280 discharges, 266 of them into the Santiago.
+	PROFEPA registró 159 industrias que descargan aguas residuales al Río Santiago (zona de Ocotlán y dos corredores); CONAGUA contó 280 descargas, 266 de ellas al Santiago.
+IMTA study for CEA Jalisco (sampling Mar 2009–May 2010) detected 1,090 toxic substances, chemicals and metals in discharges and river water; 87–94% of industries failed at least one NOM-001-SEMARNAT-1996 parameter, and industrial discharges were more polluting than municipal ones.
+	Un estudio del IMTA para la CEA Jalisco (muestreo de marzo de 2009 a mayo de 2010) detectó 1,090 sustancias tóxicas, químicos y metales en las descargas y el agua del río; 87–94% de las industrias incumplió al menos un parámetro de la NOM-001-SEMARNAT-1996, y las descargas industriales contaminaban más que las municipales.
+Miguel Ángel López Rocha (8–9 years old) fell into the Río Santiago/El Ahogado canal at El Salto on 25 Jan 2008 and died on 13 Feb 2008; hospital notes diagnosed arsenic poisoning. CNDH Recommendation 12/2010 (2 Mar 2010) faulted CONAGUA for failing to enforce environmental norms.
+	Miguel Ángel López Rocha (8–9 años) cayó al Río Santiago/canal El Ahogado en El Salto el 25 de enero de 2008 y murió el 13 de febrero de 2008; las notas del hospital diagnosticaron intoxicación por arsénico. La Recomendación 12/2010 de la CNDH (2 de marzo de 2010) responsabilizó a CONAGUA por no hacer cumplir las normas ambientales.
+An IMTA June 2008 monitoring report (cited by CNDH 12/2010) concluded the main source of Santiago pollution is water from Arroyo El Ahogado; Puente Grande showed significant acute toxicity attributed to heavy metals.
+	Un informe de monitoreo del IMTA de junio de 2008 (citado por la CNDH 12/2010) concluyó que la principal fuente de contaminación del Santiago es el agua del Arroyo El Ahogado; Puente Grande mostró toxicidad aguda significativa atribuida a metales pesados.
+Jalisco human rights commission (CEDHJ) issued Macro-Recomendación 1/2009 with 100 points addressed to the governor, 14 municipalities, SIAPA and CEA.
+	La Comisión Estatal de Derechos Humanos de Jalisco (CEDHJ) emitió la Macro-Recomendación 1/2009, con 100 puntos dirigidos al gobernador, 14 municipios, el SIAPA y la CEA.
+Greenpeace/UCCS/Un Salto de Vida study: >90% of residents of El Salto, Juanacatlán and Ocotlán live within 5 km of the Santiago, El Ahogado or Zula; 51% (El Salto) and 81% (Juanacatlán) live within 1 km. Mortality from hypertensive kidney disease and renal failure rose in El Salto and Juanacatlán in 2007–2010.
+	Estudio de Greenpeace/UCCS/Un Salto de Vida: más del 90% de los habitantes de El Salto, Juanacatlán y Ocotlán vive a menos de 5 km del Santiago, El Ahogado o el Zula; 51% (El Salto) y 81% (Juanacatlán) vive a menos de 1 km. La mortalidad por enfermedad renal hipertensiva e insuficiencia renal aumentó en El Salto y Juanacatlán en 2007–2010.
+The same study listed the 10 facilities with the highest RETC-reported heavy-metal and cyanide discharges (2004–2009): CIBA (now Huntsman), Grupo Celanese, Cervecería Modelo de Guadalajara, Nestlé México, Hilasal Mexicana, Cervecería Cuauhtémoc Moctezuma, Casa Cuervo, IBM de México, Servicios Estrella Azul de Occidente (only 9 names are printed).
+	El mismo estudio enumeró las 10 instalaciones con mayores descargas de metales pesados y cianuro reportadas al RETC (2004–2009): CIBA (hoy Huntsman), Grupo Celanese, Cervecería Modelo de Guadalajara, Nestlé México, Hilasal Mexicana, Cervecería Cuauhtémoc Moctezuma, Casa Cuervo, IBM de México y Servicios Estrella Azul de Occidente (solo aparecen impresos 9 nombres).
+A UASLP study commissioned by CEA (2009–2010) of ~300 children found high exposure to lead, arsenic, cadmium, mercury, benzene and POPs in El Salto, Juanacatlán, La Cofradía and Puente Grande; results were kept secret for years. CEDHJ found rights violations by CEA and health authorities (June 2022).
+	Un estudio de la UASLP encargado por la CEA (2009–2010) con ~300 niñas y niños encontró alta exposición a plomo, arsénico, cadmio, mercurio, benceno y compuestos orgánicos persistentes en El Salto, Juanacatlán, La Cofradía y Puente Grande; los resultados se mantuvieron en secreto durante años. La CEDHJ determinó violaciones de derechos por parte de la CEA y las autoridades de salud (junio de 2022).
+At the El Salto–Juanacatlán waterfall the polluted, sulfate-rich water churns into thick foam that wind carries onto the bridge and homes; residents report headaches, nausea and eye irritation.
+	En la cascada El Salto–Juanacatlán, el agua contaminada y rica en sulfatos se agita hasta formar una espuma espesa que el viento lleva al puente y a las casas; los habitantes reportan dolor de cabeza, náuseas e irritación de ojos.
+All urban drains flow into the El Salto–Juanacatlán diversion dam; foam bubbles 15–50 cm in diameter rise from the falls and drift onto passers-by and neighbours.
+	Todos los drenajes urbanos llegan a la presa derivadora El Salto–Juanacatlán; burbujas de espuma de 15 a 50 cm de diámetro se elevan de la cascada y caen sobre transeúntes y vecinos.
+UN Working Group on Business and Human Rights members visited the falls in 2016 and called it "una catástrofe ecológica"; Greenpeace sampling the same year found nonylphenols, phthalates and bisphenol-A in treated effluent of PTAR El Ahogado.
+	Integrantes del Grupo de Trabajo de la ONU sobre Empresas y Derechos Humanos visitaron la cascada en 2016 y la llamaron "una catástrofe ecológica"; el muestreo de Greenpeace de ese año encontró nonilfenoles, ftalatos y bisfenol A en el efluente tratado de la PTAR El Ahogado.
+PROFEPA Recommendation PFPA/1/2C.5/03/2017 to upstream Lerma states (Durango, Guanajuato, Edomex, Michoacán, Nayarit, Querétaro, Zacatecas): the Lerma–Santiago basin shows arsenic, cyanide, mercury, benzene, vinyl chloride, lead, cadmium, chromium and other contaminants — pollution also arrives from the Lerma via Lake Chapala.
+	Recomendación PFPA/1/2C.5/03/2017 de PROFEPA a estados de la cuenca (Durango, Guanajuato, Estado de México, Michoacán, Nayarit, Querétaro, Zacatecas): la cuenca Lerma–Santiago presenta arsénico, cianuro, mercurio, benceno, cloruro de vinilo, plomo, cadmio, cromo y otros contaminantes. La contaminación también llega del Lerma a través del Lago de Chapala.
+IACHR granted precautionary measures MC-708-19 (Resolution 7/2020, 5 Feb 2020) to residents within ~5 km of the Santiago in Juanacatlán and El Salto and four Poncitlán localities on Lake Chapala (San Pedro Itzicán, Agua Caliente, Chalpicote, Mezcala).
+	La CIDH otorgó las medidas cautelares MC-708-19 (Resolución 7/2020, 5 de febrero de 2020) a quienes viven a menos de ~5 km del Santiago en Juanacatlán y El Salto, y a cuatro localidades de Poncitlán en el Lago de Chapala (San Pedro Itzicán, Agua Caliente, Chalpicote, Mezcala).
+CNDH Recommendation 134/2022 (30 Jun 2022) to SEMARNAT, CONAGUA, PROFEPA, the federal Health Ministry, Jalisco's governor and El Salto, Juanacatlán and Poncitlán: violations of rights to a healthy environment, water and sanitation, health and children's best interest.
+	Recomendación 134/2022 de la CNDH (30 de junio de 2022) a SEMARNAT, CONAGUA, PROFEPA, la Secretaría de Salud federal, el gobernador de Jalisco y El Salto, Juanacatlán y Poncitlán: violaciones a los derechos a un medio ambiente sano, al agua y saneamiento, a la salud y al interés superior de la niñez.
+Chronic kidney disease has been reported since the early 1990s on the Lake Chapala shore, with most cases in San Pedro Itzicán and Agua Caliente (Poncitlán); authorities attribute it to multiple factors and have not established a causal link to water pollution.
+	Desde principios de los años 90 se reporta enfermedad renal crónica en la ribera del Lago de Chapala, con la mayoría de los casos en San Pedro Itzicán y Agua Caliente (Poncitlán); las autoridades la atribuyen a múltiples factores y no han establecido una relación causal con la contaminación del agua.
+RENAMECA data reviewed by CNDH: Santiago water was "strongly contaminated" for fecal coliforms at all 9 study sites and "contaminated" for DQO at almost all; high Vibrio fischeri toxicity at the site before Nestlé (Ocotlán) and after Arroyo El Ahogado.
+	Datos de la RENAMECA revisados por la CNDH: el agua del Santiago estaba "fuertemente contaminada" por coliformes fecales en los 9 sitios de estudio y "contaminada" en DQO en casi todos; alta toxicidad de Vibrio fischeri en el sitio antes de Nestlé (Ocotlán) y después del Arroyo El Ahogado.
+In CONAGUA's 2025 semáforo, every site with 2025 data on the Santiago from Ocotlán to Puente Grande, on Arroyo El Ahogado and on the Zula is RED (failing DQO and fecal coliforms/E. coli; Vibrio toxicity at El Ahogado sites); on the Lerma near Chapala 5 of 6 sites with 2025 data are red and one yellow.
+	En el semáforo 2025 de CONAGUA, todos los sitios con datos de 2025 en el Santiago, de Ocotlán a Puente Grande, en el Arroyo El Ahogado y en el Zula están en ROJO (incumplen DQO y coliformes fecales/E. coli; toxicidad de Vibrio en los sitios de El Ahogado); en el Lerma cerca de Chapala, 5 de 6 sitios con datos de 2025 están en rojo y uno en amarillo.
+The Santiago basin in Jalisco (6.29 M people) generates ~13,400 L/s of wastewater; 68 PTARs treat 9,926 L/s (74%), up from 7,764 L/s in 2018. Hydrogen sulfide at the El Salto–Juanacatlán dam fell from 10.82 to 9.10 mg/L after solar recirculators were installed.
+	La cuenca del Santiago en Jalisco (6.29 millones de personas) genera ~13,400 L/s de aguas residuales; 68 PTAR tratan 9,926 L/s (74%), frente a 7,764 L/s en 2018. El ácido sulfhídrico en la presa El Salto–Juanacatlán bajó de 10.82 a 9.10 mg/L tras instalar recirculadores solares.
+CEA reported 103 wastewater and industrial discharges into the Río Santiago found by 40 CONAGUA inspectors; polluted water reached the Las Pintas system and the Miravalle water-treatment plant intake.
+	La CEA reportó 103 descargas residuales e industriales al Río Santiago halladas por 40 inspectores de CONAGUA; el agua contaminada llegó al sistema Las Pintas y a la toma de la potabilizadora Miravalle.
+An industrial corridor grows on the river
+	Un corredor industrial crece junto al río
+159 industries, 280 discharges
+	159 industrias, 280 descargas
+1,090 toxic substances detected
+	1,090 sustancias tóxicas detectadas
+A boy dies after falling into the river
+	Un niño muere tras caer al río
+El Ahogado: the main source
+	El Ahogado: la fuente principal
+100-point state human-rights recommendation
+	Recomendación estatal de derechos humanos con 100 puntos
+Living next to the river
+	Vivir junto al río
+The ten biggest metal and cyanide dischargers
+	Las diez que más metales y cianuro descargan
+Children exposed to metals and benzene
+	Niñas y niños expuestos a metales y benceno
+Toxic foam at the falls
+	Espuma tóxica en la cascada
+Every city drain ends at the falls
+	Todos los drenajes terminan en la cascada
+"An ecological catastrophe"
+	"Una catástrofe ecológica"
+Pollution also arrives from the Lerma
+	La contaminación también llega del Lerma
+Inter-American precautionary measures
+	Medidas cautelares de la Comisión Interamericana
+National human-rights recommendation 134/2022
+	Recomendación nacional de derechos humanos 134/2022
+Kidney disease on the Chapala shore
+	Enfermedad renal en la ribera de Chapala
+Fecal coliforms at every site
+	Coliformes fecales en todos los sitios
+Every 2025 station on the Santiago is red
+	Todas las estaciones del Santiago en 2025 están en rojo
+74% of wastewater treated
+	Se trata el 74% de las aguas residuales
+103 discharges found; drinking-water intake reached
+	103 descargas halladas; llegaron a la toma de agua potable
+El Salto – Ocotlán industrial corridor
+	Corredor industrial El Salto – Ocotlán
+Río Santiago, Ocotlán to El Salto
+	Río Santiago, de Ocotlán a El Salto
+Arroyo El Ahogado at El Salto
+	Arroyo El Ahogado en El Salto
+Metro Guadalajara and the Santiago
+	Área metropolitana de Guadalajara y el Santiago
+El Salto and Juanacatlán
+	El Salto y Juanacatlán
+Industry releasing to water
+	Industria que descarga al agua
+El Salto–Juanacatlán diversion dam
+	Presa derivadora El Salto–Juanacatlán
+Falls and PTAR El Ahogado
+	Cascada y PTAR El Ahogado
+Lerma basin → Lake Chapala
+	Cuenca del Lerma → Lago de Chapala
+Juanacatlán, El Salto and Poncitlán shore
+	Juanacatlán, El Salto y ribera de Poncitlán
+San Pedro Itzicán and Agua Caliente
+	San Pedro Itzicán y Agua Caliente
+Santiago basin treatment plants
+	Plantas de tratamiento de la cuenca del Santiago
+Las Pintas and Miravalle plant
+	Las Pintas y planta Miravalle
+Lerma into Chapala
+	El Lerma llega a Chapala
+Ocotlán: the Santiago is born
+	Ocotlán: nace el Santiago
+The El Salto corridor
+	El corredor de El Salto
+Guadalajara’s buried rivers
+	Los ríos enterrados de Guadalajara
+Dams and the Pacific
+	Las presas y el Pacífico
+The Lerma drains the industrial Bajío and ends in Lake Chapala, Mexico’s largest lake (≈1100 km², 7 m average depth, Ramsar site 1973).
+	El Lerma drena el Bajío industrial y termina en el Lago de Chapala, el más grande de México (≈1100 km², 7 m de profundidad media, sitio Ramsar 1973).
+Guadalajara pumps about 60% of its drinking water from here (6.65 m³/s in 2025, SIAPA/PIA) through the 1991 Chapala–Guadalajara aqueduct and the older Atequiza–Las Pintas canal system. The lake sits in watershed 1217 Río Lerma 7, which CONAGUA lists in deficit (−250.7 hm³/yr).
+	Guadalajara bombea de aquí cerca del 60% de su agua potable (6.65 m³/s en 2025, SIAPA/PIA) por el acueducto Chapala–Guadalajara de 1991 y el antiguo sistema de canales Atequiza–Las Pintas. El lago está en la cuenca 1217 Río Lerma 7, que CONAGUA clasifica en déficit (−250.7 hm³/año).
+The Río Santiago leaves the lake at Ocotlán. For decades the lake has released little water, so the first kilometres mostly carry the Río Zula and local wastewater.
+	El Río Santiago sale del lago en Ocotlán. Durante décadas el lago ha soltado poca agua, así que los primeros kilómetros llevan sobre todo al Río Zula y aguas residuales locales.
+Ocotlán and Poncitlán host food, chemical and furniture plants. Red dots are CONAGUA stations that fail the federal traffic-light (fecal coliforms, COD, toxicity).
+	En Ocotlán y Poncitlán hay plantas de alimentos, químicas y de muebles. Los puntos rojos son estaciones de CONAGUA que reprueban el semáforo federal (coliformes fecales, DQO, toxicidad).
+Since the 1970s an industrial corridor of chemical, textile, electronics, automotive and food plants has grown along the river between Ocotlán and El Salto. Magenta circles are facilities that reported pollutant releases to water or sewer to SEMARNAT’s RETC; size is cumulative kg 2004–2022.
+	Desde los años 70 ha crecido junto al río, entre Ocotlán y El Salto, un corredor industrial de plantas químicas, textiles, electrónicas, automotrices y de alimentos. Los círculos magenta son instalaciones que reportaron al RETC de SEMARNAT descargas de contaminantes al agua o al drenaje; el tamaño indica los kg acumulados 2004–2022.
+The Arroyo El Ahogado and Canal Las Pintas bring south-metro sewage and industrial effluent into the river just above the Juanacatlán falls, where hydrogen sulfide and toxic foam drift over El Salto and Juanacatlán. In 2008 a boy, Miguel Ángel López Rocha, died after falling into the river here (CNDH Rec. 12/2010).
+	El Arroyo El Ahogado y el Canal Las Pintas llevan aguas negras del sur de la metrópoli y efluentes industriales al río justo antes del Salto de Juanacatlán, donde el ácido sulfhídrico y la espuma tóxica llegan a El Salto y Juanacatlán. En 2008 un niño, Miguel Ángel López Rocha, murió tras caer aquí al río (CNDH Rec. 12/2010).
+The city was built over the Atemajac valley. The Río San Juan de Dios has been piped since 1909 under Calzada Independencia; the Atemajac, Osorio and Río Blanco carry the city’s storm and wastewater north and east into the barranca.
+	La ciudad se construyó sobre el valle de Atemajac. El Río San Juan de Dios está entubado desde 1909 bajo la Calzada Independencia; el Atemajac, el Osorio y el Río Blanco llevan las aguas pluviales y residuales de la ciudad al norte y al oriente, hacia la barranca.
+Two macro-plants, Agua Prieta (8.5 m³/s design, 2014) and El Ahogado, now treat much of the metro wastewater, but both still discharge to the Santiago and Agua Prieta needs upgrading to meet NOM-001-SEMARNAT-2021.
+	Dos macroplantas, Agua Prieta (diseño de 8.5 m³/s, 2014) y El Ahogado, tratan hoy gran parte de las aguas residuales de la metrópoli, pero ambas siguen descargando al Santiago, y Agua Prieta necesita modernizarse para cumplir la NOM-001-SEMARNAT-2021.
+A canyon about 600 m deep on Guadalajara’s northern edge, protected since 2016 as a state natural area (≈21,383 ha with the Río Verde canyon). It holds 368 wild vertebrate species.
+	Un cañón de unos 600 m de profundidad en el borde norte de Guadalajara, protegido desde 2016 como área natural estatal (≈21,383 ha junto con el cañón del Río Verde). Alberga 368 especies de vertebrados silvestres.
+The river at its bottom collects the metro’s wastewater. The Arcediano dam, planned here to supply the city, was suspended in 2009 after the village was displaced, partly because the water was too contaminated to treat.
+	El río en el fondo recoge las aguas residuales de la metrópoli. La presa de Arcediano, planeada aquí para abastecer a la ciudad, se suspendió en 2009 después de desplazar al pueblo, en parte porque el agua estaba demasiado contaminada para tratarla.
+Below the Verde confluence the Santiago crosses Santa Rosa, La Yesca, El Cajón and Aguamilpa dams before reaching the Pacific north-west of San Blas, Nayarit, after 562 km. CONAGUA estimates mean natural runoff of 7,349 hm³/yr.
+	Después de la confluencia con el Verde, el Santiago cruza las presas Santa Rosa, La Yesca, El Cajón y Aguamilpa antes de llegar al Pacífico al noroeste de San Blas, Nayarit, tras 562 km. CONAGUA estima un escurrimiento natural medio de 7,349 hm³/año.
+Severe contamination is documented in the Jalisco reach (El Salto-Juanacatlan to Arcediano). Evidence that it is detectable at Aguamilpa exists from 1992-1997 monitoring (organic pollution indicators, nitrogen/phosphorus above ecological criteria); no recent peer-reviewed study of the Nayarit estuary/coast was found. The mouth borders Marismas Nacionales (Ramsar 732), one of the Pacific’s largest mangrove systems.
+	Hay contaminación severa documentada en el tramo de Jalisco (de El Salto-Juanacatlán a Arcediano). Existe evidencia de que se detecta en Aguamilpa en monitoreos de 1992-1997 (indicadores de contaminación orgánica, nitrógeno y fósforo por encima de los criterios ecológicos); no se encontró ningún estudio reciente revisado por pares sobre el estuario o la costa de Nayarit. La desembocadura colinda con Marismas Nacionales (Ramsar 732), uno de los sistemas de manglar más grandes del Pacífico.
+SEMARNAT RETC 2004–2022 · CNDH 134/2022 · IACHR MC-708-19
+	SEMARNAT RETC 2004–2022 · CNDH 134/2022 · CIDH MC-708-19
+Lake Chapala is the main source for the Guadalajara metro (≈60% of SIAPA supply; PIA documents say the aqueduct serves >60% of the population). Its level falls ~0.7–1.5 m each dry season (evaporation + extraction) and recovers in the rainy season with Lerma inflows; lows in 1955, 1990–91 and 2001–02 drove the 1991 aqueduct and the search for the Calderón/Zapotillo sources. It is also a Ramsar wetland (site 1973).
+	El Lago de Chapala es la fuente principal del área metropolitana de Guadalajara (≈60% del abastecimiento del SIAPA; documentos del PIA dicen que el acueducto sirve a >60% de la población). Su nivel baja ~0.7–1.5 m cada temporada seca (evaporación + extracción) y se recupera en las lluvias con los aportes del Lerma; los mínimos de 1955, 1990–91 y 2001–02 impulsaron el acueducto de 1991 y la búsqueda de las fuentes Calderón/Zapotillo. También es un humedal Ramsar (sitio 1973).
+record low, 954 hm³; 2002 low 91.07
+	mínimo histórico, 954 hm³; mínimo de 2002: 91.07
+Yearly dry-season minimum and rainy-season maximum, CEA gauge scale (cota 97.80 ≈ 1,523.8 m a.s.l.). 1900–2021 and 2024–2026 from CEA Jalisco; 2022–23 are spot readings from press/UdeG.
+	Mínimo anual en temporada seca y máximo en temporada de lluvias, en la escala de la CEA (cota 97.80 ≈ 1,523.8 m s. n. m.). 1900–2021 y 2024–2026 de la CEA Jalisco; 2022–23 son lecturas puntuales de prensa/UdeG.
+Guadalajara’s concession is 240 hm³/yr (7.61 m³/s). Actual extraction in 2025: 6.65 m³/s, 60.2% of SIAPA supply.
+	La concesión de Guadalajara es de 240 hm³/año (7.61 m³/s). Extracción real en 2025: 6.65 m³/s, 60.2% del abastecimiento del SIAPA.
+SIAPA supply by source, 2025: Chapala 60.2%, Calderón/Río Verde 17.2%, wells 22.6% (total 11.05 m³/s).
+	Abastecimiento del SIAPA por fuente, 2025: Chapala 60.2%, Calderón/Río Verde 17.2%, pozos 22.6% (total 11.05 m³/s).
+Same day each year (22 Nov): 2024 95.17 (62.51%) · 2025 96.18 (76.69%) · 2026 95.62 (68.77%).
+	El mismo día de cada año (22 nov): 2024 95.17 (62.51%) · 2025 96.18 (76.69%) · 2026 95.62 (68.77%).
+The lake drops about 0.7–1.5 m each dry season through evaporation and extraction, and recovers with Lerma inflows in the rains. The lows of 1955, 1990–91 and 2001–02 pushed the city to build the 1991 aqueduct and to seek water from Calderón and El Zapotillo.
+	El lago baja entre 0.7 y 1.5 m cada temporada seca por evaporación y extracción, y se recupera con los aportes del Lerma en las lluvias. Los mínimos de 1955, 1990–91 y 2001–02 llevaron a la ciudad a construir el acueducto de 1991 y a buscar agua en Calderón y El Zapotillo.
+Pollution foam on the Río Santiago in the Barranca de Huentitán, downstream of Guadalajara, April 2024.
+	Espuma de contaminación en el Río Santiago en la Barranca de Huentitán, aguas abajo de Guadalajara, abril de 2024.
+The old bridge at Puente Grande (Tololotlán), Tonalá, over the Río Santiago, 2018.
+	El puente antiguo de Puente Grande (Tololotlán), Tonalá, sobre el Río Santiago, 2018.
+The riverside in Juanacatlán, with water hyacinth on the Río Santiago and El Salto across the river, August 2024.
+	La orilla del río en Juanacatlán, con lirio acuático en el Río Santiago y El Salto al otro lado, agosto de 2024.
+Heaps of toxic foam on the Río Santiago at Huentitán, downstream of the Juanacatlán falls, April 2024.
+	Montones de espuma tóxica en el Río Santiago en Huentitán, aguas abajo del Salto de Juanacatlán, abril de 2024.
+The Salto de Juanacatlán falls and the old mill and power plant, in a historic photo from before the pollution.
+	El Salto de Juanacatlán y el antiguo molino y planta eléctrica, en una foto histórica anterior a la contaminación.
+Lake Chapala from the International Space Station, January 2025: the Lerma enters at the east end; Guadalajara is to the north-west.
+	El Lago de Chapala desde la Estación Espacial Internacional, enero de 2025: el Lerma entra por el extremo oriente; Guadalajara está al noroeste.
+Fishing boats on Lake Chapala at Mezcala, Poncitlán, 2015.
+	Lanchas de pesca en el Lago de Chapala, en Mezcala, Poncitlán, 2015.
+The Río Santiago at Juanacatlán, May 2024.
+	El Río Santiago en Juanacatlán, mayo de 2024.
+Lake Chapala from the hills of San Pedro Itzicán, Poncitlán, 2010.
+	El Lago de Chapala desde los cerros de San Pedro Itzicán, Poncitlán, 2010.
+The Río Lerma at Ocotlán, 2017.
+	El Río Lerma en Ocotlán, 2017.
+Presa Las Pintas, the reservoir on the Las Pintas sewage canal, El Salto, 2010.
+	Presa Las Pintas, el embalse del canal de aguas negras Las Pintas, El Salto, 2010.
+Río Santiago (downstream of PTAR Agua Prieta)
+	Río Santiago (aguas abajo de la PTAR Agua Prieta)
+Chapala (CONAGUA 2021 row lists it under Poncitlán; capacity match by name only)
+	Chapala (CONAGUA 2021 la registra en Poncitlán; capacidad emparejada solo por nombre)
+Tlajomulco de Zúñiga (El Salto corridor)
+	Tlajomulco de Zúñiga (corredor de El Salto)
