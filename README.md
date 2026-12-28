@@ -16,4 +16,4 @@ Interactive satellite map of the Lerma–Chapala–Santiago system around Guadal
 Download into `source/rios-data/` from https://github.com/nvkelso/natural-earth-vector/tree/master/geojson (public domain), then run `node source/build.mjs`:
 `ne_10m_rivers_lake_centerlines.geojson`, `ne_10m_rivers_north_america.geojson`, `ne_10m_admin_1_states_provinces.geojson`.
 
-Live site: https://daniellacamarena.github.io/rios-guadalajara/
+Live site: https://cielo-suelo.github.io/rios-guadalajara/
